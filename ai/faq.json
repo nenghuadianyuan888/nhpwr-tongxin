@@ -1,0 +1,42 @@
+{
+ "site": "Telecom Remote Power Systems",
+ "generated_at": "2026-12-27",
+ "faq": {
+  "zh": [
+   {
+    "q": "通信远供和普通直流远供有什么区别？",
+    "a": "通信远供更强调 DC 48 V 设备兼容、19 英寸机架与 N+1 冗余、站点防雷接地、远程监控与备电接口；场景上围绕基站、微波站、直放站与通信机房组织。"
+   },
+   {
+    "q": "通信远供能替代市电引入吗？",
+    "a": "在站址分散、市电引入周期长或增容困难时，远供可作为更快的供电方式；涉及既有宏站或重要节点，仍建议保留市电与蓄电池后备并按设计规范论证。"
+   },
+   {
+    "q": "48 V 末端电压怎么保证？",
+    "a": "先按站点负载与距离核算线路压降，选择 300–400 V 直流母线或提高送出电压；远端机输出 43–58 V 可调，按蓄电池均充电压与设备允许范围设定。"
+   },
+   {
+    "q": "机房机架要按 N+1 配吗？",
+    "a": "建议按负载与可靠性要求配置 N+1 冗余模块；通信机房、重要汇聚点与单站功耗较高的 5G 站点尤其需要。模块支持热插拔，可在不停机情况下更换。"
+   }
+  ],
+  "en": [
+   {
+    "q": "How does telecom remote power differ from general DC remote power?",
+    "a": "Telecom systems emphasise DC 48 V compatibility, 19-inch N+1 racks, site earthing and SPD, remote monitoring and battery interfaces, and are organised around base stations, microwave links, repeaters and telecom rooms."
+   },
+   {
+    "q": "Can remote power replace a utility connection?",
+    "a": "Where sites are scattered or new mains connections are slow, remote power can be faster. For existing macro sites or critical nodes, keep mains and battery backup and verify against design requirements."
+   },
+   {
+    "q": "How is the 48 V site voltage maintained?",
+    "a": "Calculate line drop from site load and distance, use a 300–400 V DC bus or raise transmission voltage, and set the remote terminal output within 43–58 V according to battery float voltage and equipment limits."
+   },
+   {
+    "q": "Should the room rack be N+1?",
+    "a": "For telecom rooms, aggregation points and high-power 5G sites, configure N+1 redundant modules. Hot-swappable modules allow replacement without shutting down the load."
+   }
+  ]
+ }
+}

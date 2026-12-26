@@ -1,0 +1,1022 @@
+{
+ "site": "Telecom Remote Power Systems",
+ "site_zh": "能华通信远供",
+ "site_key": "tongxin",
+ "url": "https://tongxin.nhpwr.com",
+ "languages": [
+  "zh-CN",
+  "en"
+ ],
+ "generated_at": "2026-12-27",
+ "page_count": 110,
+ "sections": [
+  "products",
+  "solutions",
+  "selection",
+  "cases",
+  "support",
+  "news",
+  "about",
+  "contact"
+ ],
+ "contact": {
+  "company": "济南能华机电设备有限公司",
+  "company_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "phone": "0531-68684888",
+  "mobile": "18766446695",
+  "email": "18766446695@163.com",
+  "address": "山东省济南市高新区联合财富广场1号楼1506"
+ },
+ "pages": [
+  {
+   "url": "https://tongxin.nhpwr.com/",
+   "rel": "",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远距离供电_5G基站远供电源_通信基站远供方案-能华",
+   "description": "通信远距离供电方案与设备：机房集中 48V，远端站点就近降压，覆盖 5G 基站、微波站、直放站与通信/边缘机房，机架 N+1 冗余、站点耐候防护，7 款设备成套选型。",
+   "priority": "1.0"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/",
+   "rel": "products/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供设备_产品中心_机房机架与站点降压设备-能华",
+   "description": "通信远供设备全系：机房电源发生器与 48V 模块化机架、远端智能转换柜、站点远端机、智能室外柜与 IP67/IP66 抱杆模块，按机房端/站点端与安装方式选型。",
+   "priority": "0.95"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/headend/",
+   "rel": "products/headend/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供局端设备_机房升压电源_48V模块化机架-能华",
+   "description": "通信远供局端设备：ZGY-SG 电源发生器在机房集中升压至 DC 300–400V，ZGY-RM 模块化机架输出 DC 48V、4U 热插拔、N+1 冗余；按站址数量与总功耗配容量。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/headend/power-generator.html",
+   "rel": "products/headend/power-generator.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供电源发生器_ZGY-SG系列_机房集中升压-能华",
+   "description": "ZGY-SG 系列远供电源发生器：AC 380V 输入、DC 300–400V 输出，10–60kW 多型号，具备软启动、限流、绝缘监测与并机扩容，适用于通信机房集中升压与 3–20km 级站址送出。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/headend/modular-rack.html",
+   "rel": "products/headend/modular-rack.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信机房模块化远供电源_ZGY-RM系列_48V机架-能华",
+   "description": "ZGY-RM 系列模块化远供电源机架，4U 机架/多柜并机，5–50kW 容量，模块热插拔与 N+1 冗余，输出 DC 48V，适用于通信机房、基站汇聚机房与边缘机房的 DC48V 集中供电。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/terminal/",
+   "rel": "products/terminal/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供远端设备_基站远端机_远端智能转换柜-能华",
+   "description": "通信远供末端设备：ZGY-RT 远端机与 ZGY-ATS 远端智能电源转换柜，把 300–400V 远供母线降压为 DC 48V / AC 220V，装在基站、微波站与机房，兼容通信 48V 设备。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html",
+   "rel": "products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远端智能电源转换柜_ZGY-ATS系列_DC转220V48V-能华",
+   "description": "ZGY-ATS 系列终端智能电源转换柜，将 DC 200–400V 远供母线转换为 AC 220V 与 DC 48V，5–30kVA，室内 IP54 / 户外 IP55 可选，适用于通信机房、站点机房与直放站的多制式负载供电。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/terminal/remote-terminal.html",
+   "rel": "products/terminal/remote-terminal.html",
+   "lang": "zh",
+   "type": "",
+   "title": "基站远距离供电远端机_ZGY-RT系列_站点就近降压-能华",
+   "description": "ZGY-RT 系列远程供电系统远端机，1–10kW，将 DC 300–400V 降压为 DC 48V / AC 220V，IP65 壁挂/落地、IP66 不锈钢防腐，适用于基站、微波站、直放站与偏远站点的就近降压。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/outdoor/",
+   "rel": "products/outdoor/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供户外柜_基站站点电源柜_抱杆模块-能华",
+   "description": "通信远供户外柜与模块：ZGY-OC 智能室外柜、ZGY-M 铸铝防水模块（IP67 抱杆）、ZGY-ML 铝壳模块（IP66 轻量化），适配基站站址、微波站与屋顶/灯杆站点。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html",
+   "rel": "products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信智能室外远供电源柜_ZGY-OC系列_基站站点-能华",
+   "description": "ZGY-OC 系列智能室外远供电源柜，5–25kVA，双开门防护柜，集成远供转换、配电与温控，IP55/IP65 可选，适用于基站站址、微波站与直放站等户外站点。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/outdoor/cast-aluminum-module.html",
+   "rel": "products/outdoor/cast-aluminum-module.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信铸铝防水远供电源模块_ZGY-M系列_IP67站点抱杆-能华",
+   "description": "ZGY-M 系列铸铝防水远供电源模块，5–10kW，IP67 防护，压铸铝壳体，抱杆/挂墙安装，输入 DC 300–400V，输出 DC 48V，适用于通信杆塔、屋顶抱杆与空间受限的站点。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/products/outdoor/aluminum-module.html",
+   "rel": "products/outdoor/aluminum-module.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信铝壳远供电源模块_ZGY-ML系列_IP66站点安装-能华",
+   "description": "ZGY-ML 系列铝壳室外远供电源模块，3–8kW，铝型材壳体轻量化设计，IP66 防护，抱杆/挂墙安装，DC 300–400V 转 DC 48V，适用于屋顶抱杆、灯杆站与空间狭小的通信点位。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/solutions/",
+   "rel": "solutions/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供方案_5G基站微波站与通信机房-能华",
+   "description": "按通信场景查看远距离供电方案：5G 基站与通信点位、微波站/直放站/偏远站址、通信机房与边缘机房 DC48V 集中供电，给出系统架构、容量配置与设备清单。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/solutions/5g-base-station.html",
+   "rel": "solutions/5g-base-station.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信基站远距离供电方案_5G基站与通信点位远供-能华",
+   "description": "通信基站与 5G 点位远供方案：机房侧集中升压/输出，远端站点布置 ZGY-RT 远端机降压为 DC 48V / AC 220V，站址防护用 IP65 柜体或 IP67 抱杆模块；兼容通信 48V 设备，减少站点市电引入。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/solutions/microwave-repeater.html",
+   "rel": "solutions/microwave-repeater.html",
+   "lang": "zh",
+   "type": "",
+   "title": "微波站直放站偏远站址远供方案_无市电点位-能华",
+   "description": "微波站、直放站与偏远站址远供方案：针对市电引入困难、站址分散的点位，采用机房集中升压、站点侧降压与耐候设备，可结合光伏/柴发/备电，减少上站维护。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/solutions/telecom-room.html",
+   "rel": "solutions/telecom-room.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信机房DC48V集中供电方案_模块化机架与末端配电-能华",
+   "description": "通信机房与边缘机房 DC48V 集中供电方案：以模块化远供电源机架为核心，模块热插拔、N+1 冗余，配套末端转换柜为机房 AC 负载与前端设备供电。",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/selection/guide.html",
+   "rel": "selection/guide.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供系统选型指南_站址功耗到设备配置-能华",
+   "description": "通信远供怎么选？按「站址数量与分布→单站功耗→最远距离→48V 输出与备电→机房端容量」五步计算，附基站典型功耗表、配置清单模板与扩容建议。",
+   "priority": "0.92"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/selection/voltage-drop.html",
+   "rel": "selection/voltage-drop.html",
+   "lang": "zh",
+   "type": "",
+   "title": "基站远供距离与压降计算_48V站点线径与损耗-能华",
+   "description": "基站远供压降计算教程：给出直流压降公式、单站功耗与回路核算方法，分析 48V 远端降压对线径的影响，附在线计算器、线径对照表与算例。",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/selection/compare.html",
+   "rel": "selection/compare.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供和市电引入区别_三种站址供电方式对比-能华",
+   "description": "对比通信远供、市电引入与蓄电池备电三种方式：在施工周期、造价、供电稳定性、维护量与可扩容性上的差异，给出基站、微波站与偏远站址的选型建议。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/selection/principle.html",
+   "rel": "selection/principle.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供系统原理_机房48V升压与站点降压图解-能华",
+   "description": "图解通信远供系统原理：机房模块化机架集中升压/输出，沿电缆或复合光缆送到远端站点，站点侧远端机降压为 DC 48V / AC 220V，说明冗余与监控如何配置。",
+   "priority": "0.82"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/selection/faq.html",
+   "rel": "selection/faq.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供常见问题FAQ_距离_48V_安装_备电-能华",
+   "description": "汇总通信远距离供电常见问题：能供多远、和通信 48V 设备怎么兼容、要不要备电、断站怎么告警、防雷与安装怎么要求。",
+   "priority": "0.8"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/cases/",
+   "rel": "cases/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供案例_5G基站与偏远站址项目实录-能华",
+   "description": "通信远供项目案例汇总：5G 基站、微波站/偏远站址等场景，记录站址数量、单站功耗、最远距离、机房端与站点端配置、运行效果。",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/cases/5g.html",
+   "rel": "cases/5g.html",
+   "lang": "zh",
+   "type": "",
+   "title": "5G基站远距离供电案例_机房机架与站点配置实录-能华",
+   "description": "5G 基站远距离供电项目案例：记录站址数量、单站功耗、最远距离、机房模块化机架配置、站点远端机与防护配置、运行效果。",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/cases/microwave.html",
+   "rel": "cases/microwave.html",
+   "lang": "zh",
+   "type": "",
+   "title": "微波站偏远站址远供案例_耐候设备与配置实录-能华",
+   "description": "微波站与偏远站址远供项目案例：记录站址分布、市电条件、备电方式、耐候设备配置与运行效果。",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/support/downloads.html",
+   "rel": "support/downloads.html",
+   "lang": "zh",
+   "type": "",
+   "title": "资料下载中心_通信远供选型手册_说明书与图纸-能华",
+   "description": "免费下载通信远供相关资料：产品选型手册、说明书、系统拓扑图、接线图与 CAD 图纸，按产品分类检索，留资后获取下载链接。",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/support/installation.html",
+   "rel": "support/installation.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供安装调试指南_接线图与验收要点-能华",
+   "description": "通信远供设备安装调试指南：开箱检查、局端与远端接线、防雷接地、上电顺序、通讯调试与试运行验收，附接线示意图与常见错误清单。",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/support/inquiry-checklist.html",
+   "rel": "support/inquiry-checklist.html",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供选型询价清单_6项参数快速报价-能华",
+   "description": "提交通信远供项目询价前请准备：最远供电距离、负载总功率、负载电压、点位数量、安装环境、现有供电条件，附在线询价表单，技术工程师 1 个工作日内回复配置与报价。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/about/",
+   "rel": "about/",
+   "lang": "zh",
+   "type": "",
+   "title": "关于能华_通信远供设备厂家_济南能华机电设备有限公司-能华",
+   "description": "济南能华机电设备有限公司（能华电源）专注电源设备研发生产，提供通信远供相关电源发生器、远端机、户外电源柜等成套设备，厂家直供，支持非标定制与技术支持。",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/about/factory.html",
+   "rel": "about/factory.html",
+   "lang": "zh",
+   "type": "",
+   "title": "工厂与资质_通信远供电源生产厂家_济南能华机电-能华",
+   "description": "走进能华生产车间与检测环节：钣金、装配、老化、检测与出厂检验流程，展示企业资质、产品检测报告与质量管理体系，支持客户验厂。",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/contact/",
+   "rel": "contact/",
+   "lang": "zh",
+   "type": "",
+   "title": "联系我们_通信远供选型咨询与报价-能华",
+   "description": "联系济南能华机电：电话/微信 18766446695，提交通信远供选型需求或询价表单，技术工程师 1 个工作日内回复配置建议与报价，支持全国发货与现场调试。",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/",
+   "rel": "news/",
+   "lang": "zh",
+   "type": "",
+   "title": "新闻资讯_通信远供技术文章与行业动态-能华",
+   "description": "通信远供技术文章与公司动态：原理、选型计算、安装调试、故障排查与场景应用案例，持续更新，帮助工程技术人员解决现场问题。",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-10/",
+   "rel": "news/daily-20261227-10/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远距离供电：询价要提供哪些参数？6项资料清单_通信远供_能华",
+   "description": "通信远距离供电：围绕6km、1.75kW、35mm²铜芯典型工况，说明项目询价清单的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-09/",
+   "rel": "news/daily-20261227-09/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供非标定制：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
+   "description": "通信远供非标定制：围绕10km、1.5kW、50mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-08/",
+   "rel": "news/daily-20261227-08/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供质保：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
+   "description": "通信远供质保：围绕9km、2.5kW、70mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-07/",
+   "rel": "news/daily-20261227-07/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供招标：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
+   "description": "通信远供招标：围绕8km、2.25kW、70mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-06/",
+   "rel": "news/daily-20261227-06/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供价格：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
+   "description": "通信远供价格：围绕7km、2.0kW、50mm²铜芯典型工况，说明防雷接地与IP防护的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-05/",
+   "rel": "news/daily-20261227-05/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供厂家：末端48V/220V怎么匹配？最低输入电压核对_通信远供_能华",
+   "description": "通信远供厂家：围绕6km、1.75kW、35mm²铜芯典型工况，说明末端设备匹配的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-04/",
+   "rel": "news/daily-20261227-04/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供改造：电缆截面怎么选？10km回路核算示例_通信远供_能华",
+   "description": "通信远供改造：围绕10km、1.5kW、50mm²铜芯典型工况，说明电缆截面与敷设的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-03/",
+   "rel": "news/daily-20261227-03/",
+   "lang": "zh",
+   "type": "",
+   "title": "专网通信远供：局端容量选多大？并机与N+1配置说明_通信远供_能华",
+   "description": "专网通信远供：围绕9km、2.5kW、70mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-02/",
+   "rel": "news/daily-20261227-02/",
+   "lang": "zh",
+   "type": "",
+   "title": "偏远站址远供：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
+   "description": "偏远站址远供：围绕8km、2.25kW、70mm²铜芯典型工况，说明负载统计与同时率的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261227-01/",
+   "rel": "news/daily-20261227-01/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信机房48V远供：压降怎么算？以7km、2.0kW为例_通信远供_能华",
+   "description": "通信机房48V远供：围绕7km、2.0kW、50mm²铜芯典型工况，说明距离与压降核算的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s28/",
+   "rel": "news/s28/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供非标定制：通信机架与户外柜非标定制流程_通信远供_能华",
+   "description": "通信远供非标定制：通信远供非标定制：需求。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s27/",
+   "rel": "news/s27/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供质保：通信远供设备交期与质保怎么约定？_通信远供_能华",
+   "description": "通信远供质保：通信远供质保：交期。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s26/",
+   "rel": "news/s26/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供招标：通信远供设备招标参数模板_通信远供_能华",
+   "description": "通信远供招标：通信远供招标：48V。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s25/",
+   "rel": "news/s25/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供价格：通信远供设备报价由什么决定？_通信远供_能华",
+   "description": "通信远供价格：通信远供价格：功率。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s24/",
+   "rel": "news/s24/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供厂家：通信远供电源厂家怎么选？_通信远供_能华",
+   "description": "通信远供厂家：通信远供厂家：通信案例。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s23/",
+   "rel": "news/s23/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供改造：既有通信站址远供改造怎么做？_通信远供_能华",
+   "description": "通信远供改造：通信远供改造：现状勘查。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s22/",
+   "rel": "news/s22/",
+   "lang": "zh",
+   "type": "",
+   "title": "专网通信远供：广电与专网站点怎么集中供电？_通信远供_能华",
+   "description": "专网通信远供：专网通信远供：站点分散。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s21/",
+   "rel": "news/s21/",
+   "lang": "zh",
+   "type": "",
+   "title": "偏远站址远供：偏远站址无市电，远供和光伏怎么选？_通信远供_能华",
+   "description": "偏远站址远供：偏远站址远供：距离。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s20/",
+   "rel": "news/s20/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信机房48V远供：通信机房 DC48V 怎么集中供电？_通信远供_能华",
+   "description": "通信机房48V远供：通信机房48V远供：模块化机架。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s19/",
+   "rel": "news/s19/",
+   "lang": "zh",
+   "type": "",
+   "title": "微波站远供：微波站与直放站怎么远供？_通信远供_能华",
+   "description": "微波站远供：微波站远供：偏远站址。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s18/",
+   "rel": "news/s18/",
+   "lang": "zh",
+   "type": "",
+   "title": "5G基站远供：5G 基站远距离供电怎么做？_通信远供_能华",
+   "description": "5G基站远供：5G基站远供：机房集中。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s17/",
+   "rel": "news/s17/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供巡检：通信远供日常巡检清单_通信远供_能华",
+   "description": "通信远供巡检：通信远供巡检：机房机架。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s16/",
+   "rel": "news/s16/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供故障排查：通信远供断站怎么排查？告警怎么看？_通信远供_能华",
+   "description": "通信远供故障排查：通信远供故障排查：站点无电。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s15/",
+   "rel": "news/s15/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供防雷接地：通信站点与铁塔怎么防雷接地？_通信远供_能华",
+   "description": "通信远供防雷接地：通信远供防雷接地：SPD。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s14/",
+   "rel": "news/s14/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供机架安装：通信机房模块化机架怎么安装、怎么配 N+1_通信远供_能华",
+   "description": "通信远供机架安装：通信远供机架安装：4U 机架。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s13/",
+   "rel": "news/s13/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供接线图与机房安装要点_通信远供_能华",
+   "description": "通信远供接线图：通信远供接线图：机房机架接线。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s12/",
+   "rel": "news/s12/",
+   "lang": "zh",
+   "type": "",
+   "title": "5G基站功耗：5G 基站功耗与远供容量怎么配？_通信远供_能华",
+   "description": "5G基站功耗：5G基站功耗：AAU/RRU 功耗。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s11/",
+   "rel": "news/s11/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供扩容：通信远供怎么扩容？预留与并机_通信远供_能华",
+   "description": "通信远供扩容：通信远供扩容：机架空位。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s10/",
+   "rel": "news/s10/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供备电：通信远供要不要备电？备电怎么算？_通信远供_能华",
+   "description": "通信远供备电：通信远供备电：站点备电。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s09/",
+   "rel": "news/s09/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供电缆：通信远供用电缆还是复合光缆？_通信远供_能华",
+   "description": "通信远供电缆：通信远供电缆：电缆/光电复合缆。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s08/",
+   "rel": "news/s08/",
+   "lang": "zh",
+   "type": "",
+   "title": "基站功耗清单：单站功耗与机房端容量怎么算？_通信远供_能华",
+   "description": "基站功耗清单：基站功耗清单：基站设备功耗。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s07/",
+   "rel": "news/s07/",
+   "lang": "zh",
+   "type": "",
+   "title": "基站远供压降计算：基站远供距离与压降怎么算？含 10 站址算_通信远供_能华",
+   "description": "基站远供压降计算：基站远供压降计算：公式。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s06/",
+   "rel": "news/s06/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供选型：通信远供系统怎么选？五步配出机房与站点配置_通信远供_能华",
+   "description": "通信远供选型：通信远供选型：站址→功耗→距离→48V→机房端。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s05/",
+   "rel": "news/s05/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供区别：通信远供和普通直流远供有什么区别？_通信远供_能华",
+   "description": "通信远供区别：通信远供区别：48V 制式。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s04/",
+   "rel": "news/s04/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供系统组成：通信远供系统由哪些设备组成？_通信远供_能华",
+   "description": "通信远供系统组成：通信远供系统组成：机房局端/线路/站点远端/户外柜与模块。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s03/",
+   "rel": "news/s03/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供和市电引入有什么区别？_通信远供_能华",
+   "description": "通信远供和市电引入：通信远供和市电引入：周期/造价/稳定性/维护/扩容。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s02/",
+   "rel": "news/s02/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供48V：通信远供为什么在机房集中 48V？_通信远供_能华",
+   "description": "通信远供48V：通信远供48V：压降与线径。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/s01/",
+   "rel": "news/s01/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远距离供电是什么？机房集中+站点降压讲清_通信远供_能华",
+   "description": "通信远距离供电：通信远距离供电：三部分组成。本文按现场条件、计算方法和设备配置逐步说明，供通信远供项目选型参考。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/",
+   "rel": "en/",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power | DC 48 V Base Station Power | NH POWER",
+   "description": "Telecom remote power for 5G sites, microwave stations, repeaters and edge rooms: DC 48 V modular racks, remote terminals, outdoor cabinets and IP67 pole modules with N+1 redundancy.",
+   "priority": "1.0"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/",
+   "rel": "en/products/",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Products | Head-end, Line, Terminal & Outdoor Equipment | NH POWER",
+   "description": "Browse the telecom remote power product range: head-end generators, modular racks, isolation converters, remote terminals, outdoor cabinets and IP-rated modules. Technical data and model tables on every page.",
+   "priority": "0.95"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/headend/",
+   "rel": "en/products/headend/",
+   "lang": "en",
+   "type": "",
+   "title": "Head-end Generation – Telecom Remote Power Equipment | NH POWER",
+   "description": "Step-up generators and modular racks that turn mains or -48 V into a long-distance DC bus. Model tables, application notes and selection guidance from NH POWER.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/headend/power-generator.html",
+   "rel": "en/products/headend/power-generator.html",
+   "lang": "en",
+   "type": "",
+   "title": "Remote Feeding Power Generator ZGY-SG | Telecom Remote Power | NH POWER",
+   "description": "Remote Feeding Power Generator (ZGY-SG): Head-end step-up and transmission: sends power to scattered loads 3–20 km away. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/headend/modular-rack.html",
+   "rel": "en/products/headend/modular-rack.html",
+   "lang": "en",
+   "type": "",
+   "title": "Modular Remote Power Rack ZGY-RM | Telecom Remote Power | NH POWER",
+   "description": "Modular Remote Power Rack (ZGY-RM): 4U rack with hot-swappable modules for centralized DC 48 V in equipment rooms. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/terminal/",
+   "rel": "en/products/terminal/",
+   "lang": "en",
+   "type": "",
+   "title": "Terminal Conversion & Distribution – Telecom Remote Power Equipment | NH POWER",
+   "description": "Remote terminals and intelligent conversion cabinets that deliver 48 V DC and 220 V AC at the load. Model tables, application notes and selection guidance from NH POWER.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/terminal/intelligent-conversion-cabinet.html",
+   "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "en",
+   "type": "",
+   "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | Telecom Remote Power | NH POWER",
+   "description": "Intelligent Terminal Power Conversion Cabinet (ZGY-ATS): Converts the remote DC bus into 220 V AC and 48 V DC at the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/terminal/remote-terminal.html",
+   "rel": "en/products/terminal/remote-terminal.html",
+   "lang": "en",
+   "type": "",
+   "title": "Remote Feeding System Terminal ZGY-RT | Telecom Remote Power | NH POWER",
+   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 300–400 V DC feeder down to 48 V or 220 V next to the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/outdoor/",
+   "rel": "en/products/outdoor/",
+   "lang": "en",
+   "type": "",
+   "title": "Outdoor Cabinets & Power Modules – Telecom Remote Power Equipment | NH POWER",
+   "description": "IP-rated outdoor cabinets, integrated cabinets and pole/wall modules for harsh environments. Model tables, application notes and selection guidance from NH POWER.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/outdoor/smart-outdoor-cabinet.html",
+   "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "en",
+   "type": "",
+   "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | Telecom Remote Power | NH POWER",
+   "description": "Smart Outdoor Remote Power Cabinet (ZGY-OC): Double-door outdoor cabinet integrating conversion, distribution and thermal control. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/outdoor/cast-aluminum-module.html",
+   "rel": "en/products/outdoor/cast-aluminum-module.html",
+   "lang": "en",
+   "type": "",
+   "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | Telecom Remote Power | NH POWER",
+   "description": "Cast-aluminium Waterproof Remote Power Module (ZGY-M): Die-cast aluminium, IP67, pole or wall mounted directly. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/products/outdoor/aluminum-module.html",
+   "rel": "en/products/outdoor/aluminum-module.html",
+   "lang": "en",
+   "type": "",
+   "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | Telecom Remote Power | NH POWER",
+   "description": "Aluminium-housing Outdoor Remote Power Module (ZGY-ML): Aluminium profile, lightweight, for poles and tight spaces. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/solutions/",
+   "rel": "en/solutions/",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Solutions by Application | NH POWER",
+   "description": "Application solutions for telecom remote power: system architecture, equipment configuration, design points, FAQs and recommended products for each site type.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/solutions/5g-base-station.html",
+   "rel": "en/solutions/5g-base-station.html",
+   "lang": "en",
+   "type": "",
+   "title": "5G Base Station & Telecom Site Remote Power | Telecom Remote Power Solution | NH POWER",
+   "description": "5G Base Station & Telecom Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/solutions/microwave-repeater.html",
+   "rel": "en/solutions/microwave-repeater.html",
+   "lang": "en",
+   "type": "",
+   "title": "Microwave Station, Repeater & Remote Site Remote Power | Telecom Remote Power Solution | NH POWER",
+   "description": "Microwave Station, Repeater & Remote Site Remote Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/solutions/telecom-room.html",
+   "rel": "en/solutions/telecom-room.html",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Room & Edge Room DC 48 V Centralized Power | Telecom Remote Power Solution | NH POWER",
+   "description": "Telecom Room & Edge Room DC 48 V Centralized Power: site challenges, system architecture, equipment list, design points, FAQs and a request-for-quote checklist from NH POWER.",
+   "priority": "0.88"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/selection/guide.html",
+   "rel": "en/selection/guide.html",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Sizing Guide – Five Steps to Select a System | NH POWER",
+   "description": "Size a telecom remote power system in five steps: farthest distance, coincident load, transmission voltage, cable size and voltage drop, then head-end and terminal equipment. Includes worked examples and a typical configuration table.",
+   "priority": "0.92"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/selection/voltage-drop.html",
+   "rel": "en/selection/voltage-drop.html",
+   "lang": "en",
+   "type": "",
+   "title": "Remote Power Voltage Drop Calculator | Telecom Remote Power | NH POWER",
+   "description": "Calculate line current, voltage drop, end-point voltage and line loss for a two-wire DC remote power feeder. Change distance, load, bus voltage and cable size to see the result instantly.",
+   "priority": "0.9"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/selection/compare.html",
+   "rel": "en/selection/compare.html",
+   "lang": "en",
+   "type": "",
+   "title": "DC Remote Power vs AC Remote Power vs Local Supply | Telecom Remote Power | NH POWER",
+   "description": "Compare DC remote power, AC remote power and individual local connections on reach, conductor size, voltage drop, protection, maintenance and suitable applications for telecom remote power projects.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/selection/principle.html",
+   "rel": "en/selection/principle.html",
+   "lang": "en",
+   "type": "",
+   "title": "How DC Remote Power Works – System Principle | Telecom Remote Power | NH POWER",
+   "description": "Understand the head-end, DC feeder, isolation and terminal stages of a remote power system, plus chain and star topologies, earthing, insulation monitoring and protection.",
+   "priority": "0.82"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/selection/faq.html",
+   "rel": "en/selection/faq.html",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power FAQ – Frequently Asked Questions | NH POWER",
+   "description": "Answers to common questions about telecom remote power: distance limits, voltage drop, protection, outdoor IP ratings, redundancy, installation and quotation inputs.",
+   "priority": "0.8"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/cases/",
+   "rel": "en/cases/",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Project Reference Templates | NH POWER",
+   "description": "Reference layouts for telecom remote power projects. Each case shows the site scope, load list, equipment configuration and lessons, ready to be replaced with verified project data before publication.",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/cases/5g.html",
+   "rel": "en/cases/5g.html",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Case Reference: Remote Power Reference Project | NH POWER",
+   "description": "Reference case layout for a telecom remote power project: site challenges, load and distance, equipment configuration, commissioning notes and results. Example data is marked as a template.",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/cases/microwave.html",
+   "rel": "en/cases/microwave.html",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Case Reference: Remote Power Reference Project | NH POWER",
+   "description": "Reference case layout for a telecom remote power project: site challenges, load and distance, equipment configuration, commissioning notes and results. Example data is marked as a template.",
+   "priority": "0.65"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/support/downloads.html",
+   "rel": "en/support/downloads.html",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Technical Downloads – Selection Manuals & Datasheets | NH POWER",
+   "description": "Download the selection manual, product datasheet summary, inquiry checklist and site survey form for NH POWER remote power systems.",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/support/installation.html",
+   "rel": "en/support/installation.html",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Installation & Commissioning Guide | NH POWER",
+   "description": "Installation guide for remote power systems: routing and separation, cable termination, polarity checks, earthing, SPD, insulation tests, commissioning and handover records.",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/support/inquiry-checklist.html",
+   "rel": "en/support/inquiry-checklist.html",
+   "lang": "en",
+   "type": "",
+   "title": "Request a Telecom Remote Power Quote – Six Inputs for a Fast Proposal | NH POWER",
+   "description": "Send six project inputs (farthest distance, total load, load voltage, number of points, installation environment and existing supply) and receive a configuration proposal within one business day.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/about/",
+   "rel": "en/about/",
+   "lang": "en",
+   "type": "",
+   "title": "About NH POWER – Telecom Remote Power Manufacturer | Jinan Nenghua",
+   "description": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd. designs and manufactures telecom remote power equipment in Jinan, China, from head-end generators to outdoor modules and cabinets.",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/about/factory.html",
+   "rel": "en/about/factory.html",
+   "lang": "en",
+   "type": "",
+   "title": "NH POWER Factory – Manufacturing & Testing | Telecom Remote Power",
+   "description": "Inside the NH POWER factory: sheet-metal fabrication, assembly, burn-in, electrical testing and pre-delivery inspection for remote power generators, cabinets and modules.",
+   "priority": "0.7"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/contact/",
+   "rel": "en/contact/",
+   "lang": "en",
+   "type": "",
+   "title": "Contact NH POWER – Telecom Remote Power Engineering & Sales",
+   "description": "Contact Jinan Nenghua for remote power selection and quotation: phone 0531-68684888, mobile/WeChat +86 187 6644 6695, email 18766446695@163.com, or use the online inquiry form.",
+   "priority": "0.75"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/news/",
+   "rel": "en/news/",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power News & Technical Insights | NH POWER",
+   "description": "Technical articles, selection notes, installation guidance and project checklists for telecom remote power systems, updated regularly by NH POWER engineers.",
+   "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/news/voltage-drop/",
+   "rel": "en/news/voltage-drop/",
+   "lang": "en",
+   "type": "",
+   "title": "How to calculate voltage drop on a 300–400 V D | NH POWER",
+   "description": "How to calculate voltage drop on a 300–400 V DC feeder – practical guidance from NH POWER for telecom remote power projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/news/rfq-checklist/",
+   "rel": "en/news/rfq-checklist/",
+   "lang": "en",
+   "type": "",
+   "title": "Five inputs every remote power RFQ should incl | NH POWER",
+   "description": "Five inputs every remote power RFQ should include – practical guidance from NH POWER for telecom remote power projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/news/dc-vs-local-ac/",
+   "rel": "en/news/dc-vs-local-ac/",
+   "lang": "en",
+   "type": "",
+   "title": "DC remote power vs local AC connections for sc | NH POWER",
+   "description": "DC remote power vs local AC connections for scattered loads – practical guidance from NH POWER for telecom remote power projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/news/ip65-vs-ip67/",
+   "rel": "en/news/ip65-vs-ip67/",
+   "lang": "en",
+   "type": "",
+   "title": "IP65 vs IP67: choosing outdoor enclosures and  | NH POWER",
+   "description": "IP65 vs IP67: choosing outdoor enclosures and modules – practical guidance from NH POWER for telecom remote power projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/news/spd-and-earthing/",
+   "rel": "en/news/spd-and-earthing/",
+   "lang": "en",
+   "type": "",
+   "title": "Designing surge protection and earthing for lo | NH POWER",
+   "description": "Designing surge protection and earthing for long feeders – practical guidance from NH POWER for telecom remote power projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/news/commissioning/",
+   "rel": "en/news/commissioning/",
+   "lang": "en",
+   "type": "",
+   "title": "A practical checklist for remote power commiss | NH POWER",
+   "description": "A practical checklist for remote power commissioning – practical guidance from NH POWER for telecom remote power projects.",
+   "priority": "0.55"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/privacy/",
+   "rel": "privacy/",
+   "lang": "zh",
+   "type": "",
+   "title": "隐私政策_能华机电",
+   "description": "济南能华机电设备有限公司网站隐私政策，说明询价信息与访问日志的处理方式。",
+   "priority": "0.3"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/privacy/",
+   "rel": "en/privacy/",
+   "lang": "en",
+   "type": "",
+   "title": "Privacy Policy | NH POWER",
+   "description": "How this website handles inquiry information and basic analytics data.",
+   "priority": "0.3"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/sitemap/",
+   "rel": "sitemap/",
+   "lang": "zh",
+   "type": "",
+   "title": "网站地图_能华机电",
+   "description": "网站全部页面索引。",
+   "priority": "0.4"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/en/sitemap/",
+   "rel": "en/sitemap/",
+   "lang": "en",
+   "type": "",
+   "title": "Telecom Remote Power Site Map – All Pages | NH POWER",
+   "description": "Complete index of Chinese and English pages on this NH POWER remote power website.",
+   "priority": "0.4"
+  }
+ ]
+}
