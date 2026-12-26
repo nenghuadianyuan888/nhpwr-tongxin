@@ -37,6 +37,10 @@ jobs:
           python3 _build/daily_gen.py --site tongxin --date "$DATE"
           python3 _build/build.py --site tongxin
 
+      - name: Submit sitemap and full URL set to Bing and Google
+        run: |
+          python3 _build/search_submit.py --site tongxin
+
       - name: Commit and push main
         run: |
           git config user.name "nhpwr-bot"
