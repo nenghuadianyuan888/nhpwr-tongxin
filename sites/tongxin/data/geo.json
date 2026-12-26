@@ -1,0 +1,76 @@
+{
+ "@context": "https://schema.org",
+ "generated_at": "2026-12-27",
+ "entity": {
+  "name": "济南能华机电设备有限公司",
+  "name_en": "Jinan Nenghua Mechanical & Electrical Equipment Co., Ltd.",
+  "brand": "NH POWER",
+  "url": "https://tongxin.nhpwr.com",
+  "address": {
+   "streetAddress": "山东省济南市高新区联合财富广场1号楼1506",
+   "addressLocality": "济南市",
+   "addressRegion": "山东省",
+   "addressCountry": "CN"
+  },
+  "telephone": "0531-68684888",
+  "email": "18766446695@163.com",
+  "founded": 2009
+ },
+ "site_role": "S5 · 能华通信基站远供站（Telecom Remote Power Systems）",
+ "primary_keywords": [
+  "通信远距离供电、基站远距离供电设备",
+  "通信远供电源发生器",
+  "通信机房模块化远供电源",
+  "通信远端智能电源转换柜",
+  "基站远距离供电远端机",
+  "通信智能室外远供电源柜",
+  "通信铸铝防水远供电源模块",
+  "通信铝壳远供电源模块",
+  "通信远距离供电",
+  "微波站远距离供电",
+  "通信机房48V远供"
+ ],
+ "product_series": [
+  "ZGY-SG",
+  "ZGY-RM",
+  "ZGY-ATS",
+  "ZGY-RT",
+  "ZGY-OC",
+  "ZGY-M",
+  "ZGY-ML"
+ ],
+ "solution_slugs": [
+  "5g-base-station",
+  "microwave-repeater",
+  "telecom-room"
+ ],
+ "answer_blocks": [
+  {
+   "question": "通信远供和普通直流远供有什么区别？",
+   "answer": "通信远供更强调 DC 48 V 设备兼容、19 英寸机架与 N+1 冗余、站点防雷接地、远程监控与备电接口；场景上围绕基站、微波站、直放站与通信机房组织。"
+  },
+  {
+   "question": "通信远供能替代市电引入吗？",
+   "answer": "在站址分散、市电引入周期长或增容困难时，远供可作为更快的供电方式；涉及既有宏站或重要节点，仍建议保留市电与蓄电池后备并按设计规范论证。"
+  },
+  {
+   "question": "48 V 末端电压怎么保证？",
+   "answer": "先按站点负载与距离核算线路压降，选择 300–400 V 直流母线或提高送出电压；远端机输出 43–58 V 可调，按蓄电池均充电压与设备允许范围设定。"
+  },
+  {
+   "question": "机房机架要按 N+1 配吗？",
+   "answer": "建议按负载与可靠性要求配置 N+1 冗余模块；通信机房、重要汇聚点与单站功耗较高的 5G 站点尤其需要。模块支持热插拔，可在不停机情况下更换。"
+  }
+ ],
+ "citability": {
+  "license": "Public product information; attribution to Jinan Nenghua / NH POWER required",
+  "contact": "18766446695@163.com"
+ },
+ "indexes": {
+  "site_index": "https://tongxin.nhpwr.com/ai/site-index.json",
+  "products": "https://tongxin.nhpwr.com/ai/products.json",
+  "faq": "https://tongxin.nhpwr.com/ai/faq.json",
+  "articles": "https://tongxin.nhpwr.com/ai/articles.json",
+  "llms": "https://tongxin.nhpwr.com/llms.txt"
+ }
+}
