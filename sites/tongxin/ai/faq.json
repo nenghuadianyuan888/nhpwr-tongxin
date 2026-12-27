@@ -13,7 +13,7 @@
    },
    {
     "q": "48 V 末端电压怎么保证？",
-    "a": "先按站点负载与距离核算线路压降，选择 300–400 V 直流母线或提高送出电压；远端机输出 43–58 V 可调，按蓄电池均充电压与设备允许范围设定。"
+    "a": "先按站点负载与距离核算线路压降，选择 400–1500 V 直流母线或提高送出电压；远端机输出 43–58 V 可调，按蓄电池均充电压与设备允许范围设定。"
    },
    {
     "q": "机房机架要按 N+1 配吗？",
@@ -31,7 +31,7 @@
    },
    {
     "q": "How is the 48 V site voltage maintained?",
-    "a": "Calculate line drop from site load and distance, use a 300–400 V DC bus or raise transmission voltage, and set the remote terminal output within 43–58 V according to battery float voltage and equipment limits."
+    "a": "Calculate line drop from site load and distance, use a 400–1500 V DC bus or raise transmission voltage, and set the remote terminal output within 43–58 V according to battery float voltage and equipment limits."
    },
    {
     "q": "Should the room rack be N+1?",

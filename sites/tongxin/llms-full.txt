@@ -39,7 +39,7 @@
 - Q: 通信远供能替代市电引入吗？
   A: 在站址分散、市电引入周期长或增容困难时，远供可作为更快的供电方式；涉及既有宏站或重要节点，仍建议保留市电与蓄电池后备并按设计规范论证。
 - Q: 48 V 末端电压怎么保证？
-  A: 先按站点负载与距离核算线路压降，选择 300–400 V 直流母线或提高送出电压；远端机输出 43–58 V 可调，按蓄电池均充电压与设备允许范围设定。
+  A: 先按站点负载与距离核算线路压降，选择 400–1500 V 直流母线或提高送出电压；远端机输出 43–58 V 可调，按蓄电池均充电压与设备允许范围设定。
 - Q: 机房机架要按 N+1 配吗？
   A: 建议按负载与可靠性要求配置 N+1 冗余模块；通信机房、重要汇聚点与单站功耗较高的 5G 站点尤其需要。模块支持热插拔，可在不停机情况下更换。
 
@@ -62,7 +62,7 @@ Tagline: 局端升压与送出，把电能送到 3–20 km 外的分散负载 / 
 
 - 输入制式: AC 380 V，三相四线+PE，50 Hz
 - 输入范围: AC 323–437 V（-15%–+15%）
-- 输出制式: DC 300–400 V 可调
+- 输出制式: DC 400–1500 V 可调
 - 额定功率: 10 / 20 / 30 / 40 / 50 / 60 kW
 - 输出电流: 25–150 A（按功率配置）
 - 远供距离: 3–20 km（取决于电缆截面与负载）
@@ -73,7 +73,7 @@ Tagline: 局端升压与送出，把电能送到 3–20 km 外的分散负载 / 
 - 冷却方式: 强制风冷，独立进排风
 - 参考尺寸: 800×600×2000 mm（30 kW）
 
-Models: ZGY-SG-10 | 10 kW | AC 380 V | DC 300–400 V | ≤8 km | IP21 室内 | 小型站点、短距离; ZGY-SG-20 | 20 kW | AC 380 V | DC 300–400 V | ≤12 km | IP21 室内 | 道路监控、通信基站; ZGY-SG-30 | 30 kW | AC 380 V | DC 300–400 V | ≤15 km | IP21 室内 | ETC 门架、隧道; ZGY-SG-40 | 40 kW | AC 380 V | DC 300–400 V | ≤18 km | IP21 室内 | 多负载集中远供; ZGY-SG-50 | 50 kW | AC 380 V | DC 300–400 V | ≤20 km | IP21 室内 | 大型园区、港口; ZGY-SG-60 | 60 kW | AC 380 V | DC 300–400 V | ≤20 km | IP21 室内 | 多路并联、扩容项目
+Models: ZGY-SG-10 | 10 kW | AC 380 V | DC 400–1500 V | ≤8 km | IP21 室内 | 小型站点、短距离; ZGY-SG-20 | 20 kW | AC 380 V | DC 400–1500 V | ≤12 km | IP21 室内 | 道路监控、通信基站; ZGY-SG-30 | 30 kW | AC 380 V | DC 400–1500 V | ≤15 km | IP21 室内 | ETC 门架、隧道; ZGY-SG-40 | 40 kW | AC 380 V | DC 400–1500 V | ≤18 km | IP21 室内 | 多负载集中远供; ZGY-SG-50 | 50 kW | AC 380 V | DC 400–1500 V | ≤20 km | IP21 室内 | 大型园区、港口; ZGY-SG-60 | 60 kW | AC 380 V | DC 400–1500 V | ≤20 km | IP21 室内 | 多路并联、扩容项目
 
 
 ### ZGY-RM · 模块化远供电源机架 / Modular Remote Power Rack
@@ -100,7 +100,7 @@ Models: ZGY-RM-5 | 5 kW | AC 220 V | DC 48 V | — | 4U 机架 | 小型机房、
 URL: https://tongxin.nhpwr.com/products/terminal/intelligent-conversion-cabinet.html
 Tagline: 把远供直流母线转换成末端可用的 220 V 交流与 48 V 直流 / Converts the remote DC bus into 220 V AC and 48 V DC at the load.
 
-- 输入制式: 远供直流母线，DC 200–400 V
+- 输入制式: 远供直流母线，DC 400–1500 V
 - 输入范围: DC 180–450 V（低于 200 V 降额）
 - 输出制式: AC 220 V ±2%，50 Hz；可选 DC 48 V
 - 额定容量: 5 / 10 / 15 / 20 / 30 kVA
@@ -113,14 +113,14 @@ Tagline: 把远供直流母线转换成末端可用的 220 V 交流与 48 V 直�
 - 冷却方式: 智能温控风扇，独立进排风
 - 参考尺寸: 700×500×1200 mm（20 kVA，含脚轮）
 
-Models: ZGY-ATS-5 | 5 kVA | DC 200–400 V | AC 220 V / DC 48 V | — | IP54 室内 | 小型前端、收费亭; ZGY-ATS-10 | 10 kVA | DC 200–400 V | AC 220 V / DC 48 V | — | IP54 室内 | ETC 门架、监控箱; ZGY-ATS-15 | 15 kVA | DC 200–400 V | AC 220 V / DC 48 V | — | IP54 室内 | 隧道区域控制器; ZGY-ATS-20 | 20 kVA | DC 200–400 V | AC 220 V / DC 48 V | — | IP54 室内 | 通信机房、安防前端; ZGY-ATS-30 | 30 kVA | DC 200–400 V | AC 220 V / DC 48 V | — | IP54 室内 | 多负载集中供电; ZGY-ATS-30S | 30 kVA | DC 200–400 V | AC 220 V / DC 48 V | — | IP55 户外 | 户外站点、港口现场
+Models: ZGY-ATS-5 | 5 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 小型前端、收费亭; ZGY-ATS-10 | 10 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | ETC 门架、监控箱; ZGY-ATS-15 | 15 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 隧道区域控制器; ZGY-ATS-20 | 20 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 通信机房、安防前端; ZGY-ATS-30 | 30 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP54 室内 | 多负载集中供电; ZGY-ATS-30S | 30 kVA | DC 400–1500 V | AC 220 V / DC 48 V | — | IP55 户外 | 户外站点、港口现场
 
 
 ### ZGY-RT · 远程供电系统远端机 / Remote Feeding System Terminal
 URL: https://tongxin.nhpwr.com/products/terminal/remote-terminal.html
-Tagline: 把 300–400 V 远供母线降压为 48 V/220 V，就近供给末端设备 / Steps the 300–400 V DC feeder down to 48 V or 220 V next to the load.
+Tagline: 把 400–1500 V 远供母线降压为 48 V/220 V，就近供给末端设备 / Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load.
 
-- 输入制式: DC 300–400 V（远供母线）
+- 输入制式: DC 400–1500 V（远供母线）
 - 输入范围: DC 180–450 V（低压降额）
 - 输出制式: DC 48 V（43–58 V 可调）；可选 AC 220 V
 - 额定功率: 1 / 3 / 5 / 8 / 10 kW
@@ -133,7 +133,7 @@ Tagline: 把 300–400 V 远供母线降压为 48 V/220 V，就近供给末端�
 - 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
 - 参考尺寸: 500×350×700 mm（5 kW）
 
-Models: ZGY-RT-1 | 1 kW | DC 300–400 V | DC 48 V | ≤20 km | IP65 壁挂 | 单点摄像机; ZGY-RT-3 | 3 kW | DC 300–400 V | DC 48 V / AC 220 V | ≤20 km | IP65 壁挂 | 路侧设备、通信; ZGY-RT-5 | 5 kW | DC 300–400 V | DC 48 V / AC 220 V | ≤20 km | IP65 壁挂/落地 | ETC 门架、隧道; ZGY-RT-8 | 8 kW | DC 300–400 V | DC 48 V / AC 220 V | ≤20 km | IP65 落地 | 多路前端; ZGY-RT-10 | 10 kW | DC 300–400 V | DC 48 V / AC 220 V | ≤20 km | IP65 落地 | 集中供电点; ZGY-RT-10S | 10 kW | DC 300–400 V | DC 48 V / AC 220 V | ≤20 km | IP66 不锈钢 | 海边、盐雾环境
+Models: ZGY-RT-1 | 1 kW | DC 400–1500 V | DC 48 V | ≤20 km | IP65 壁挂 | 单点摄像机; ZGY-RT-3 | 3 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 壁挂 | 路侧设备、通信; ZGY-RT-5 | 5 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 壁挂/落地 | ETC 门架、隧道; ZGY-RT-8 | 8 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 落地 | 多路前端; ZGY-RT-10 | 10 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP65 落地 | 集中供电点; ZGY-RT-10S | 10 kW | DC 400–1500 V | DC 48 V / AC 220 V | ≤20 km | IP66 不锈钢 | 海边、盐雾环境
 
 
 ### ZGY-OC · 智能室外远供电源柜 / Smart Outdoor Remote Power Cabinet
@@ -141,7 +141,7 @@ URL: https://tongxin.nhpwr.com/products/outdoor/smart-outdoor-cabinet.html
 Tagline: 双开门室外防护柜，把远供转换、配电与温控装进一个柜体 / Double-door outdoor cabinet integrating conversion, distribution and thermal control.
 
 - 柜体形式: 双开门/单开门，室内外两用
-- 输入制式: AC 220/380 V ±15%，50 Hz；可选 DC 300–400 V
+- 输入制式: AC 220/380 V ±15%，50 Hz；可选 DC 400–1500 V
 - 输出制式: DC 48 V、AC 220 V 或多路组合
 - 参考容量: 5 / 10 / 15 / 20 / 25 kVA
 - 转换效率: ≥93%（额定负载）
@@ -160,7 +160,7 @@ Models: ZGY-OC-5 | 5 kVA | AC 220 V | DC 48 V / AC 220 V | — | IP55 落地 | �
 URL: https://tongxin.nhpwr.com/products/outdoor/cast-aluminum-module.html
 Tagline: 压铸铝壳体、IP67 防护，直接抱杆或挂墙安装 / Die-cast aluminium, IP67, pole or wall mounted directly.
 
-- 输入制式: DC 300–400 V（远供母线）
+- 输入制式: DC 400–1500 V（远供母线）
 - 输入范围: DC 200–450 V（低压降额）
 - 输出制式: DC 48 V（43–58 V 可调）
 - 额定功率: 5 / 10 kW
@@ -173,14 +173,14 @@ Tagline: 压铸铝壳体、IP67 防护，直接抱杆或挂墙安装 / Die-cast 
 - 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
 - 参考重量: 约 18 kg（10 kW）
 
-Models: ZGY-M-5 | 5 kW | DC 300–400 V | DC 48 V / 100 A | ≤20 km | IP67 抱杆/挂墙 | 单点监控、通信; ZGY-M-8 | 8 kW | DC 300–400 V | DC 48 V / 160 A | ≤20 km | IP67 抱杆/挂墙 | 多路前端; ZGY-M-10 | 10 kW | DC 300–400 V | DC 48 V / 200 A | ≤20 km | IP67 抱杆/挂墙 | 集中供电点; ZGY-M-10S | 10 kW | DC 300–400 V | DC 48 V / 200 A | ≤20 km | IP67 不锈钢壳 | 海边、盐雾; ZGY-M-10H | 10 kW | DC 300–400 V | DC 48 V / 200 A | ≤20 km | IP67 加强散热 | 高温地区; ZGY-M-10D | 10 kW | DC 300–400 V | DC 48 V / 200 A | ≤20 km | IP67 双路输出 | 双负载冗余
+Models: ZGY-M-5 | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP67 抱杆/挂墙 | 单点监控、通信; ZGY-M-8 | 8 kW | DC 400–1500 V | DC 48 V / 160 A | ≤20 km | IP67 抱杆/挂墙 | 多路前端; ZGY-M-10 | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 抱杆/挂墙 | 集中供电点; ZGY-M-10S | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 不锈钢壳 | 海边、盐雾; ZGY-M-10H | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 加强散热 | 高温地区; ZGY-M-10D | 10 kW | DC 400–1500 V | DC 48 V / 200 A | ≤20 km | IP67 双路输出 | 双负载冗余
 
 
 ### ZGY-ML · 铝壳室外远供电源模块 / Aluminium-housing Outdoor Remote Power Module
 URL: https://tongxin.nhpwr.com/products/outdoor/aluminum-module.html
 Tagline: 铝型材壳体、轻量化设计，适合立杆与狭小空间 / Aluminium profile, lightweight, for poles and tight spaces.
 
-- 输入制式: DC 300–400 V（远供母线）
+- 输入制式: DC 400–1500 V（远供母线）
 - 输入范围: DC 250–450 V（低压降额）
 - 输出制式: DC 48 V（43–58 V 可调）
 - 额定功率: 3 / 5 kW
@@ -193,7 +193,7 @@ Tagline: 铝型材壳体、轻量化设计，适合立杆与狭小空间 / Alumi
 - 保护配置: 防反接、过压/欠压、过流、短路、过温、SPD
 - 参考重量: 约 9 kg（5 kW）
 
-Models: ZGY-ML-3 | 3 kW | DC 300–400 V | DC 48 V / 60 A | ≤20 km | IP66 抱杆/挂墙 | 单点摄像机; ZGY-ML-5 | 5 kW | DC 300–400 V | DC 48 V / 100 A | ≤20 km | IP66 抱杆/挂墙 | 路侧设备、通信; ZGY-ML-5H | 5 kW | DC 300–400 V | DC 48 V / 100 A | ≤20 km | IP66 加强散热 | 高温地区; ZGY-ML-5S | 5 kW | DC 300–400 V | DC 48 V / 100 A | ≤20 km | IP66 防腐 | 海边、盐雾; ZGY-ML-5D | 5 kW | DC 300–400 V | DC 48 V / 100 A | ≤20 km | IP66 双路输出 | 双负载; ZGY-ML-8 | 8 kW | DC 300–400 V | DC 48 V / 160 A | ≤20 km | IP66 抱杆/挂墙 | 多路前端
+Models: ZGY-ML-3 | 3 kW | DC 400–1500 V | DC 48 V / 60 A | ≤20 km | IP66 抱杆/挂墙 | 单点摄像机; ZGY-ML-5 | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 抱杆/挂墙 | 路侧设备、通信; ZGY-ML-5H | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 加强散热 | 高温地区; ZGY-ML-5S | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 防腐 | 海边、盐雾; ZGY-ML-5D | 5 kW | DC 400–1500 V | DC 48 V / 100 A | ≤20 km | IP66 双路输出 | 双负载; ZGY-ML-8 | 8 kW | DC 400–1500 V | DC 48 V / 160 A | ≤20 km | IP66 抱杆/挂墙 | 多路前端
 
 
 ## Solutions
