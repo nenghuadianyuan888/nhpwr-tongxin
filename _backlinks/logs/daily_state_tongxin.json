@@ -25,10 +25,25 @@
       "status": "root_domain_only",
       "detail": "DevElif 仅接受主域 nhpwr.com（子域提交返回 422），由主域统一提交",
       "at": "2026-12-27T12:32:37+08:00"
+    },
+    "telegraph": {
+      "status": "published",
+      "url": "https://telegra.ph/通信远距离供电询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-27",
+      "detail": "Telegraph 新页面已发布，指向 https://tongxin.nhpwr.com/news/daily-20261227-10/",
+      "at": "2026-12-27T12:32:39+08:00"
     }
   },
   "telegraph": {
-    "pages": []
+    "pages": [
+      {
+        "date": "2026-12-27",
+        "url": "https://telegra.ph/通信远距离供电询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-27",
+        "title": "通信远距离供电：询价要提供哪些参数？6项资料清单 | Nenghua Telecom Remote Power",
+        "target": "https://tongxin.nhpwr.com/news/daily-20261227-10/",
+        "at": "2026-12-27T12:32:39+08:00"
+      }
+    ],
+    "access_token": "12b4c3384896fddd2396b0628c2a9ee21523f43befd860b910ffca7439bd"
   },
-  "updated_at": "2026-12-27T12:32:37+08:00"
+  "updated_at": "2026-12-27T12:32:39+08:00"
 }
