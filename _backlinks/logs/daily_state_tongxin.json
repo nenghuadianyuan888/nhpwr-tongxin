@@ -20,10 +20,15 @@
       "status": "failed",
       "detail": "异常: Session.request() got an unexpected keyword argument 'session'",
       "at": "2026-12-27T12:32:36+08:00"
+    },
+    "develif": {
+      "status": "root_domain_only",
+      "detail": "DevElif 仅接受主域 nhpwr.com（子域提交返回 422），由主域统一提交",
+      "at": "2026-12-27T12:32:37+08:00"
     }
   },
   "telegraph": {
     "pages": []
   },
-  "updated_at": "2026-12-27T12:32:36+08:00"
+  "updated_at": "2026-12-27T12:32:37+08:00"
 }
