@@ -20,9 +20,10 @@
       "at": "2026-12-27T12:35:09+08:00"
     },
     "zearches": {
-      "status": "failed",
-      "detail": "Zearches 提交未进入预约:  Free Website Directory &amp; Website Submission | Zearches Skip to content Zearches . Menu Browse directory Latest submissions How it works",
-      "at": "2026-12-27T12:35:35+08:00"
+      "status": "pending_email_verification",
+      "url": "https://zearches.com/booking.php",
+      "detail": "Zearches 已收件，发布需在 18766446695@163.com 邮箱点验证码/确认链接",
+      "at": "2026-12-27T23:42:46+08:00"
     },
     "develif": {
       "status": "root_domain_only",
@@ -48,5 +49,5 @@
     ],
     "access_token": "12b4c3384896fddd2396b0628c2a9ee21523f43befd860b910ffca7439bd"
   },
-  "updated_at": "2026-12-27T12:35:37+08:00"
+  "updated_at": "2026-12-27T23:42:46+08:00"
 }
