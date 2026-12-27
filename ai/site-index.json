@@ -52,7 +52,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供局端设备_机房升压电源_48V模块化机架-能华",
-   "description": "通信远供局端设备：ZGY-SG 电源发生器在机房集中升压至 DC 300–400V，ZGY-RM 模块化机架输出 DC 48V、4U 热插拔、N+1 冗余；按站址数量与总功耗配容量。",
+   "description": "通信远供局端设备：ZGY-SG 电源发生器在机房集中升压至 DC 400–1500V，ZGY-RM 模块化机架输出 DC 48V、4U 热插拔、N+1 冗余；按站址数量与总功耗配容量。",
    "priority": "0.85"
   },
   {
@@ -61,7 +61,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供电源发生器_ZGY-SG系列_机房集中升压-能华",
-   "description": "ZGY-SG 系列远供电源发生器：AC 380V 输入、DC 300–400V 输出，10–60kW 多型号，具备软启动、限流、绝缘监测与并机扩容，适用于通信机房集中升压与 3–20km 级站址送出。",
+   "description": "ZGY-SG 系列远供电源发生器：AC 380V 输入、DC 400–1500V 输出，10–60kW 多型号，具备软启动、限流、绝缘监测与并机扩容，适用于通信机房集中升压与 3–20km 级站址送出。",
    "priority": "0.9"
   },
   {
@@ -79,7 +79,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供远端设备_基站远端机_远端智能转换柜-能华",
-   "description": "通信远供末端设备：ZGY-RT 远端机与 ZGY-ATS 远端智能电源转换柜，把 300–400V 远供母线降压为 DC 48V / AC 220V，装在基站、微波站与机房，兼容通信 48V 设备。",
+   "description": "通信远供末端设备：ZGY-RT 远端机与 ZGY-ATS 远端智能电源转换柜，把 400–1500V 远供母线降压为 DC 48V / AC 220V，装在基站、微波站与机房，兼容通信 48V 设备。",
    "priority": "0.85"
   },
   {
@@ -88,7 +88,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远端智能电源转换柜_ZGY-ATS系列_DC转220V48V-能华",
-   "description": "ZGY-ATS 系列终端智能电源转换柜，将 DC 200–400V 远供母线转换为 AC 220V 与 DC 48V，5–30kVA，室内 IP54 / 户外 IP55 可选，适用于通信机房、站点机房与直放站的多制式负载供电。",
+   "description": "ZGY-ATS 系列终端智能电源转换柜，将 DC 400–1500V 远供母线转换为 AC 220V 与 DC 48V，5–30kVA，室内 IP54 / 户外 IP55 可选，适用于通信机房、站点机房与直放站的多制式负载供电。",
    "priority": "0.9"
   },
   {
@@ -97,7 +97,7 @@
    "lang": "zh",
    "type": "",
    "title": "基站远距离供电远端机_ZGY-RT系列_站点就近降压-能华",
-   "description": "ZGY-RT 系列远程供电系统远端机，1–10kW，将 DC 300–400V 降压为 DC 48V / AC 220V，IP65 壁挂/落地、IP66 不锈钢防腐，适用于基站、微波站、直放站与偏远站点的就近降压。",
+   "description": "ZGY-RT 系列远程供电系统远端机，1–10kW，将 DC 400–1500V 降压为 DC 48V / AC 220V，IP65 壁挂/落地、IP66 不锈钢防腐，适用于基站、微波站、直放站与偏远站点的就近降压。",
    "priority": "0.9"
   },
   {
@@ -124,7 +124,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信铸铝防水远供电源模块_ZGY-M系列_IP67站点抱杆-能华",
-   "description": "ZGY-M 系列铸铝防水远供电源模块，5–10kW，IP67 防护，压铸铝壳体，抱杆/挂墙安装，输入 DC 300–400V，输出 DC 48V，适用于通信杆塔、屋顶抱杆与空间受限的站点。",
+   "description": "ZGY-M 系列铸铝防水远供电源模块，5–10kW，IP67 防护，压铸铝壳体，抱杆/挂墙安装，输入 DC 400–1500V，输出 DC 48V，适用于通信杆塔、屋顶抱杆与空间受限的站点。",
    "priority": "0.9"
   },
   {
@@ -133,7 +133,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信铝壳远供电源模块_ZGY-ML系列_IP66站点安装-能华",
-   "description": "ZGY-ML 系列铝壳室外远供电源模块，3–8kW，铝型材壳体轻量化设计，IP66 防护，抱杆/挂墙安装，DC 300–400V 转 DC 48V，适用于屋顶抱杆、灯杆站与空间狭小的通信点位。",
+   "description": "ZGY-ML 系列铝壳室外远供电源模块，3–8kW，铝型材壳体轻量化设计，IP66 防护，抱杆/挂墙安装，DC 400–1500V 转 DC 48V，适用于屋顶抱杆、灯杆站与空间狭小的通信点位。",
    "priority": "0.9"
   },
   {
@@ -313,7 +313,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远距离供电：询价要提供哪些参数？6项资料清单_通信远供_能华",
-   "description": "通信远距离供电：围绕6km、1.75kW、35mm²铜芯典型工况，说明项目询价清单的取值、计算与配置要点。",
+   "description": "通信远距离供电：围绕6km、1.75kW、16mm²铜芯典型工况，说明项目询价清单的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -322,7 +322,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供非标定制：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
-   "description": "通信远供非标定制：围绕10km、1.5kW、50mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "description": "通信远供非标定制：围绕10km、1.5kW、16mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -331,7 +331,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供质保：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
-   "description": "通信远供质保：围绕9km、2.5kW、70mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
+   "description": "通信远供质保：围绕9km、2.5kW、16mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -340,7 +340,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供招标：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
-   "description": "通信远供招标：围绕8km、2.25kW、70mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
+   "description": "通信远供招标：围绕8km、2.25kW、16mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -349,7 +349,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供价格：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
-   "description": "通信远供价格：围绕7km、2.0kW、50mm²铜芯典型工况，说明防雷接地与IP防护的取值、计算与配置要点。",
+   "description": "通信远供价格：围绕7km、2.0kW、16mm²铜芯典型工况，说明防雷接地与IP防护的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -358,7 +358,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供厂家：末端48V/220V怎么匹配？最低输入电压核对_通信远供_能华",
-   "description": "通信远供厂家：围绕6km、1.75kW、35mm²铜芯典型工况，说明末端设备匹配的取值、计算与配置要点。",
+   "description": "通信远供厂家：围绕6km、1.75kW、16mm²铜芯典型工况，说明末端设备匹配的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -367,7 +367,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信远供改造：电缆截面怎么选？10km回路核算示例_通信远供_能华",
-   "description": "通信远供改造：围绕10km、1.5kW、50mm²铜芯典型工况，说明电缆截面与敷设的取值、计算与配置要点。",
+   "description": "通信远供改造：围绕10km、1.5kW、16mm²铜芯典型工况，说明电缆截面与敷设的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -376,7 +376,7 @@
    "lang": "zh",
    "type": "",
    "title": "专网通信远供：局端容量选多大？并机与N+1配置说明_通信远供_能华",
-   "description": "专网通信远供：围绕9km、2.5kW、70mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
+   "description": "专网通信远供：围绕9km、2.5kW、16mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -385,7 +385,7 @@
    "lang": "zh",
    "type": "",
    "title": "偏远站址远供：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
-   "description": "偏远站址远供：围绕8km、2.25kW、70mm²铜芯典型工况，说明负载统计与同时率的取值、计算与配置要点。",
+   "description": "偏远站址远供：围绕8km、2.25kW、16mm²铜芯典型工况，说明负载统计与同时率的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -394,7 +394,7 @@
    "lang": "zh",
    "type": "",
    "title": "通信机房48V远供：压降怎么算？以7km、2.0kW为例_通信远供_能华",
-   "description": "通信机房48V远供：围绕7km、2.0kW、50mm²铜芯典型工况，说明距离与压降核算的取值、计算与配置要点。",
+   "description": "通信机房48V远供：围绕7km、2.0kW、16mm²铜芯典型工况，说明距离与压降核算的取值、计算与配置要点。",
    "priority": "0.6"
   },
   {
@@ -718,7 +718,7 @@
    "lang": "en",
    "type": "",
    "title": "Remote Feeding System Terminal ZGY-RT | Telecom Remote Power | NH POWER",
-   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 300–400 V DC feeder down to 48 V or 220 V next to the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
+   "description": "Remote Feeding System Terminal (ZGY-RT): Steps the 400–1500 V DC feeder down to 48 V or 220 V next to the load. View specifications, model table, protection, FAQ and request a sizing proposal.",
    "priority": "0.9"
   },
   {
@@ -933,8 +933,8 @@
    "rel": "en/news/voltage-drop/",
    "lang": "en",
    "type": "",
-   "title": "How to calculate voltage drop on a 300–400 V D | NH POWER",
-   "description": "How to calculate voltage drop on a 300–400 V DC feeder – practical guidance from NH POWER for telecom remote power projects.",
+   "title": "How to calculate voltage drop on a 400–1500 V  | NH POWER",
+   "description": "How to calculate voltage drop on a 400–1500 V DC feeder – practical guidance from NH POWER for telecom remote power projects.",
    "priority": "0.55"
   },
   {
