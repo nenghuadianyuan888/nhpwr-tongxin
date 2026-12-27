@@ -1,29 +1,17 @@
 {
  "full_indexnow_at": "2026-12-27 09:51:05 +0800",
  "full_indexnow_count": 5193,
- "bing_sitemap_ping_at": "2026-12-27 09:51:06 +0800",
- "google_sitemap_ping_at": "2026-12-27 09:51:06 +0800",
+ "bing_sitemap_ping_at": "2026-12-27 13:45:42 +0800",
+ "google_sitemap_ping_at": "2026-12-27 13:45:42 +0800",
  "last_run": {
-  "at": "2026-12-27 09:51:02 +0800",
+  "at": "2026-12-27 13:45:42 +0800",
   "site": "tongxin",
   "host": "tongxin.nhpwr.com",
   "url_count": 5193,
-  "indexnow_full": [
-   {
-    "endpoint": "https://api.indexnow.org/indexnow",
-    "status": 200,
-    "body": ""
-   },
-   {
-    "endpoint": "https://www.bing.com/indexnow",
-    "status": 200,
-    "body": ""
-   }
-  ],
   "bing_sitemap_ping": [
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap.xml",
-    "status": 404
+    "status": 410
    },
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap-en.xml",
@@ -33,11 +21,11 @@
   "google_sitemap_ping": [
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap.xml",
-    "status": 503
+    "status": 404
    },
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap-en.xml",
-    "status": 503
+    "status": 404
    }
   ]
  }
