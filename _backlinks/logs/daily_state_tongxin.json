@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/基站远供压降计算询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-29",
-      "detail": "Telegraph 新页面已发布，指向 https://tongxin.nhpwr.com/news/daily-20261229-10/",
-      "at": "2026-12-29T16:49:54+08:00"
+      "url": "https://telegra.ph/通信远供备电询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-30",
+      "detail": "Telegraph 新页面已发布，指向 https://tongxin.nhpwr.com/news/daily-20261230-10/",
+      "at": "2026-12-30T16:38:09+08:00"
     },
     "quukke": {
       "status": "published",
@@ -329,9 +329,16 @@
         "title": "基站远供压降计算：询价要提供哪些参数？6项资料清单 | Nenghua Telecom Remote Power",
         "target": "https://tongxin.nhpwr.com/news/daily-20261229-10/",
         "at": "2026-12-29T16:49:54+08:00"
+      },
+      {
+        "date": "2026-12-30",
+        "url": "https://telegra.ph/通信远供备电询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-30",
+        "title": "通信远供备电：询价要提供哪些参数？6项资料清单 | Nenghua Telecom Remote Power",
+        "target": "https://tongxin.nhpwr.com/news/daily-20261230-10/",
+        "at": "2026-12-30T16:38:09+08:00"
       }
     ],
     "access_token": "12b4c3384896fddd2396b0628c2a9ee21523f43befd860b910ffca7439bd"
   },
-  "updated_at": "2026-12-29T16:49:55+08:00"
+  "updated_at": "2026-12-30T16:38:09+08:00"
 }
