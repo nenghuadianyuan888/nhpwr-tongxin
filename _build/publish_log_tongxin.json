@@ -1,0 +1,33 @@
+[
+ {
+  "site": "tongxin",
+  "date": "2027-01-01",
+  "urls": [
+   "https://tongxin.nhpwr.com/news/daily-20270101-10/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-09/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-08/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-07/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-06/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-05/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-04/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-03/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-02/",
+   "https://tongxin.nhpwr.com/news/daily-20270101-01/",
+   "https://tongxin.nhpwr.com/news/"
+  ],
+  "host": "tongxin.nhpwr.com",
+  "run_at": "2026-12-31 18:58:31 +0800",
+  "results": [
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "status": 200,
+    "body": ""
+   }
+  ]
+ }
+]
