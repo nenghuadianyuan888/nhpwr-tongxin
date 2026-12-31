@@ -8,7 +8,7 @@
   "en"
  ],
  "generated_at": "2026-12-27",
- "page_count": 5224,
+ "page_count": 5234,
  "sections": [
   "products",
   "solutions",
@@ -1062,6 +1062,96 @@
    "title": "新闻资讯 第 85 页_能华机电",
    "description": "通信远供新闻资讯与技术文章第 85 页，选型方法、安装要点、标准规范与项目清单。",
    "priority": "0.85"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-10/",
+   "rel": "news/daily-20261231-10/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供接线图：询价要提供哪些参数？6项资料清单_通信远供_能华",
+   "description": "通信远供接线图：围绕10km、2.5kW、16mm²铜芯典型工况，说明项目询价清单的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-09/",
+   "rel": "news/daily-20261231-09/",
+   "lang": "zh",
+   "type": "",
+   "title": "5G基站功耗：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
+   "description": "5G基站功耗：围绕9km、2.25kW、16mm²铜芯典型工况，说明运维监控与告警的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-08/",
+   "rel": "news/daily-20261231-08/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供扩容：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
+   "description": "通信远供扩容：围绕8km、2.0kW、16mm²铜芯典型工况，说明扩容与改造的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-07/",
+   "rel": "news/daily-20261231-07/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供备电：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
+   "description": "通信远供备电：围绕7km、1.75kW、16mm²铜芯典型工况，说明典型拓扑与分段的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-06/",
+   "rel": "news/daily-20261231-06/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供电缆：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
+   "description": "通信远供电缆：围绕6km、1.5kW、16mm²铜芯典型工况，说明防雷接地与IP防护的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-05/",
+   "rel": "news/daily-20261231-05/",
+   "lang": "zh",
+   "type": "",
+   "title": "基站功耗清单：末端48V/220V怎么匹配？最低输入电压核对_通信远供_能华",
+   "description": "基站功耗清单：围绕10km、2.5kW、16mm²铜芯典型工况，说明末端设备匹配的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-04/",
+   "rel": "news/daily-20261231-04/",
+   "lang": "zh",
+   "type": "",
+   "title": "基站远供压降计算：电缆截面怎么选？9km回路核算示例_通信远供_能华",
+   "description": "基站远供压降计算：围绕9km、2.25kW、16mm²铜芯典型工况，说明电缆截面与敷设的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-03/",
+   "rel": "news/daily-20261231-03/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供选型：局端容量选多大？并机与N+1配置说明_通信远供_能华",
+   "description": "通信远供选型：围绕8km、2.0kW、16mm²铜芯典型工况，说明局端容量选择的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-02/",
+   "rel": "news/daily-20261231-02/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供区别：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
+   "description": "通信远供区别：围绕7km、1.75kW、16mm²铜芯典型工况，说明负载统计与同时率的取值、计算与配置要点。",
+   "priority": "0.6"
+  },
+  {
+   "url": "https://tongxin.nhpwr.com/news/daily-20261231-01/",
+   "rel": "news/daily-20261231-01/",
+   "lang": "zh",
+   "type": "",
+   "title": "通信远供系统组成：压降怎么算？以6km、1.5kW为例_通信远供_能华",
+   "description": "通信远供系统组成：围绕6km、1.5kW、16mm²铜芯典型工况，说明距离与压降核算的取值、计算与配置要点。",
+   "priority": "0.6"
   },
   {
    "url": "https://tongxin.nhpwr.com/news/daily-20261230-10/",
