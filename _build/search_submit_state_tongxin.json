@@ -1,13 +1,76 @@
 {
- "full_indexnow_at": "2026-12-27 09:51:05 +0800",
- "full_indexnow_count": 5193,
- "bing_sitemap_ping_at": "2026-12-31 21:08:19 +0800",
- "google_sitemap_ping_at": "2026-12-31 21:08:20 +0800",
+ "full_indexnow_at": "2026-12-31 21:18:49 +0800",
+ "full_indexnow_count": 16428,
+ "bing_sitemap_ping_at": "2026-12-31 21:18:51 +0800",
+ "google_sitemap_ping_at": "2026-12-31 21:18:51 +0800",
  "last_run": {
-  "at": "2026-12-31 21:08:19 +0800",
+  "at": "2026-12-31 21:18:38 +0800",
   "site": "tongxin",
   "host": "tongxin.nhpwr.com",
   "url_count": 16428,
+  "indexnow_full": [
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "batch": 1,
+    "count": 5000,
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "batch": 1,
+    "count": 5000,
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "batch": 2,
+    "count": 5000,
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "batch": 2,
+    "count": 5000,
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "batch": 3,
+    "count": 5000,
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "batch": 3,
+    "count": 5000,
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://api.indexnow.org/indexnow",
+    "batch": 4,
+    "count": 1428,
+    "status": 200,
+    "body": ""
+   },
+   {
+    "endpoint": "https://www.bing.com/indexnow",
+    "batch": 4,
+    "count": 1428,
+    "status": 200,
+    "body": ""
+   }
+  ],
+  "indexnow_batches": {
+   "total": 4,
+   "ok": 4,
+   "chunk_size": 5000
+  },
   "bing_sitemap_ping": [
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap.xml",
@@ -15,17 +78,17 @@
    },
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap-en.xml",
-    "status": 410
+    "status": 404
    }
   ],
   "google_sitemap_ping": [
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap.xml",
-    "status": 404
+    "status": 503
    },
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap-en.xml",
-    "status": 404
+    "status": 503
    }
   ]
  }
