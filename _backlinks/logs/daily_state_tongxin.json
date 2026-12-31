@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/通信远供备电询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-30",
-      "detail": "Telegraph 新页面已发布，指向 https://tongxin.nhpwr.com/news/daily-20261230-10/",
-      "at": "2026-12-30T16:38:09+08:00"
+      "url": "https://telegra.ph/通信远供接线图询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-31",
+      "detail": "Telegraph 新页面已发布，指向 https://tongxin.nhpwr.com/news/daily-20261231-10/",
+      "at": "2026-12-31T16:34:53+08:00"
     },
     "quukke": {
       "status": "published",
@@ -336,9 +336,16 @@
         "title": "通信远供备电：询价要提供哪些参数？6项资料清单 | Nenghua Telecom Remote Power",
         "target": "https://tongxin.nhpwr.com/news/daily-20261230-10/",
         "at": "2026-12-30T16:38:09+08:00"
+      },
+      {
+        "date": "2026-12-31",
+        "url": "https://telegra.ph/通信远供接线图询价要提供哪些参数6项资料清单--Nenghua-Telecom-Remote-Power-12-31",
+        "title": "通信远供接线图：询价要提供哪些参数？6项资料清单 | Nenghua Telecom Remote Power",
+        "target": "https://tongxin.nhpwr.com/news/daily-20261231-10/",
+        "at": "2026-12-31T16:34:53+08:00"
       }
     ],
     "access_token": "12b4c3384896fddd2396b0628c2a9ee21523f43befd860b910ffca7439bd"
   },
-  "updated_at": "2026-12-30T16:38:11+08:00"
+  "updated_at": "2026-12-31T16:34:53+08:00"
 }
