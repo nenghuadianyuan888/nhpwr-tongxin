@@ -1,13 +1,13 @@
 {
  "full_indexnow_at": "2026-12-27 09:51:05 +0800",
  "full_indexnow_count": 5193,
- "bing_sitemap_ping_at": "2026-12-31 14:23:22 +0800",
- "google_sitemap_ping_at": "2026-12-31 14:23:22 +0800",
+ "bing_sitemap_ping_at": "2026-12-31 18:48:15 +0800",
+ "google_sitemap_ping_at": "2026-12-31 18:48:15 +0800",
  "last_run": {
-  "at": "2026-12-31 14:23:22 +0800",
+  "at": "2026-12-31 18:48:14 +0800",
   "site": "tongxin",
   "host": "tongxin.nhpwr.com",
-  "url_count": 5234,
+  "url_count": 6261,
   "bing_sitemap_ping": [
    {
     "sitemap": "https://tongxin.nhpwr.com/sitemap.xml",
