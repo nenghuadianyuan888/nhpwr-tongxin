@@ -1,0 +1,2635 @@
+{
+ "generated_at": "2027-01-02",
+ "total": 16438,
+ "article_pages": 16098,
+ "core_pages": [
+  {
+   "rel": "",
+   "lang": "zh",
+   "title": "通信远距离供电_5G基站远供电源_通信基站远供方案-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/",
+   "lang": "zh",
+   "title": "通信远供设备_产品中心_机房机架与站点降压设备-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/",
+   "lang": "zh",
+   "title": "通信远供局端设备_机房升压电源_48V模块化机架-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/power-generator.html",
+   "lang": "zh",
+   "title": "通信远供电源发生器_ZGY-SG系列_机房集中升压-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/headend/modular-rack.html",
+   "lang": "zh",
+   "title": "通信机房模块化远供电源_ZGY-RM系列_48V机架-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/",
+   "lang": "zh",
+   "title": "通信远供远端设备_基站远端机_远端智能转换柜-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "zh",
+   "title": "通信远端智能电源转换柜_ZGY-ATS系列_DC转220V48V-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/terminal/remote-terminal.html",
+   "lang": "zh",
+   "title": "基站远距离供电远端机_ZGY-RT系列_站点就近降压-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/",
+   "lang": "zh",
+   "title": "通信远供户外柜_基站站点电源柜_抱杆模块-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "zh",
+   "title": "通信智能室外远供电源柜_ZGY-OC系列_基站站点-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/cast-aluminum-module.html",
+   "lang": "zh",
+   "title": "通信铸铝防水远供电源模块_ZGY-M系列_IP67站点抱杆-能华",
+   "type": ""
+  },
+  {
+   "rel": "products/outdoor/aluminum-module.html",
+   "lang": "zh",
+   "title": "通信铝壳远供电源模块_ZGY-ML系列_IP66站点安装-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/",
+   "lang": "zh",
+   "title": "通信远供方案_5G基站微波站与通信机房-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/5g-base-station.html",
+   "lang": "zh",
+   "title": "通信基站远距离供电方案_5G基站与通信点位远供-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/microwave-repeater.html",
+   "lang": "zh",
+   "title": "微波站直放站偏远站址远供方案_无市电点位-能华",
+   "type": ""
+  },
+  {
+   "rel": "solutions/telecom-room.html",
+   "lang": "zh",
+   "title": "通信机房DC48V集中供电方案_模块化机架与末端配电-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/guide.html",
+   "lang": "zh",
+   "title": "通信远供系统选型指南_站址功耗到设备配置-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/voltage-drop.html",
+   "lang": "zh",
+   "title": "基站远供距离与压降计算_48V站点线径与损耗-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/compare.html",
+   "lang": "zh",
+   "title": "通信远供和市电引入区别_三种站址供电方式对比-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/principle.html",
+   "lang": "zh",
+   "title": "通信远供系统原理_机房48V升压与站点降压图解-能华",
+   "type": ""
+  },
+  {
+   "rel": "selection/faq.html",
+   "lang": "zh",
+   "title": "通信远供常见问题FAQ_距离_48V_安装_备电-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/",
+   "lang": "zh",
+   "title": "通信远供案例_5G基站与偏远站址项目实录-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/5g.html",
+   "lang": "zh",
+   "title": "5G基站远距离供电案例_机房机架与站点配置实录-能华",
+   "type": ""
+  },
+  {
+   "rel": "cases/microwave.html",
+   "lang": "zh",
+   "title": "微波站偏远站址远供案例_耐候设备与配置实录-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/downloads.html",
+   "lang": "zh",
+   "title": "资料下载中心_通信远供选型手册_说明书与图纸-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/installation.html",
+   "lang": "zh",
+   "title": "通信远供安装调试指南_接线图与验收要点-能华",
+   "type": ""
+  },
+  {
+   "rel": "support/inquiry-checklist.html",
+   "lang": "zh",
+   "title": "通信远供选型询价清单_6项参数快速报价-能华",
+   "type": ""
+  },
+  {
+   "rel": "about/",
+   "lang": "zh",
+   "title": "关于能华_通信远供设备厂家_济南能华机电设备有限公司-能华",
+   "type": ""
+  },
+  {
+   "rel": "about/factory.html",
+   "lang": "zh",
+   "title": "工厂与资质_通信远供电源生产厂家_济南能华机电-能华",
+   "type": ""
+  },
+  {
+   "rel": "contact/",
+   "lang": "zh",
+   "title": "联系我们_通信远供选型咨询与报价-能华",
+   "type": ""
+  },
+  {
+   "rel": "news/",
+   "lang": "zh",
+   "title": "新闻资讯_通信远供技术文章与行业动态-能华",
+   "type": ""
+  },
+  {
+   "rel": "news/page/2/",
+   "lang": "zh",
+   "title": "新闻资讯 第 2 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/3/",
+   "lang": "zh",
+   "title": "新闻资讯 第 3 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/4/",
+   "lang": "zh",
+   "title": "新闻资讯 第 4 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/5/",
+   "lang": "zh",
+   "title": "新闻资讯 第 5 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/6/",
+   "lang": "zh",
+   "title": "新闻资讯 第 6 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/7/",
+   "lang": "zh",
+   "title": "新闻资讯 第 7 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/8/",
+   "lang": "zh",
+   "title": "新闻资讯 第 8 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/9/",
+   "lang": "zh",
+   "title": "新闻资讯 第 9 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/10/",
+   "lang": "zh",
+   "title": "新闻资讯 第 10 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/11/",
+   "lang": "zh",
+   "title": "新闻资讯 第 11 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/12/",
+   "lang": "zh",
+   "title": "新闻资讯 第 12 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/13/",
+   "lang": "zh",
+   "title": "新闻资讯 第 13 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/14/",
+   "lang": "zh",
+   "title": "新闻资讯 第 14 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/15/",
+   "lang": "zh",
+   "title": "新闻资讯 第 15 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/16/",
+   "lang": "zh",
+   "title": "新闻资讯 第 16 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/17/",
+   "lang": "zh",
+   "title": "新闻资讯 第 17 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/18/",
+   "lang": "zh",
+   "title": "新闻资讯 第 18 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/19/",
+   "lang": "zh",
+   "title": "新闻资讯 第 19 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/20/",
+   "lang": "zh",
+   "title": "新闻资讯 第 20 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/21/",
+   "lang": "zh",
+   "title": "新闻资讯 第 21 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/22/",
+   "lang": "zh",
+   "title": "新闻资讯 第 22 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/23/",
+   "lang": "zh",
+   "title": "新闻资讯 第 23 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/24/",
+   "lang": "zh",
+   "title": "新闻资讯 第 24 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/25/",
+   "lang": "zh",
+   "title": "新闻资讯 第 25 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/26/",
+   "lang": "zh",
+   "title": "新闻资讯 第 26 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/27/",
+   "lang": "zh",
+   "title": "新闻资讯 第 27 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/28/",
+   "lang": "zh",
+   "title": "新闻资讯 第 28 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/29/",
+   "lang": "zh",
+   "title": "新闻资讯 第 29 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/30/",
+   "lang": "zh",
+   "title": "新闻资讯 第 30 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/31/",
+   "lang": "zh",
+   "title": "新闻资讯 第 31 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/32/",
+   "lang": "zh",
+   "title": "新闻资讯 第 32 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/33/",
+   "lang": "zh",
+   "title": "新闻资讯 第 33 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/34/",
+   "lang": "zh",
+   "title": "新闻资讯 第 34 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/35/",
+   "lang": "zh",
+   "title": "新闻资讯 第 35 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/36/",
+   "lang": "zh",
+   "title": "新闻资讯 第 36 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/37/",
+   "lang": "zh",
+   "title": "新闻资讯 第 37 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/38/",
+   "lang": "zh",
+   "title": "新闻资讯 第 38 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/39/",
+   "lang": "zh",
+   "title": "新闻资讯 第 39 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/40/",
+   "lang": "zh",
+   "title": "新闻资讯 第 40 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/41/",
+   "lang": "zh",
+   "title": "新闻资讯 第 41 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/42/",
+   "lang": "zh",
+   "title": "新闻资讯 第 42 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/43/",
+   "lang": "zh",
+   "title": "新闻资讯 第 43 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/44/",
+   "lang": "zh",
+   "title": "新闻资讯 第 44 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/45/",
+   "lang": "zh",
+   "title": "新闻资讯 第 45 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/46/",
+   "lang": "zh",
+   "title": "新闻资讯 第 46 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/47/",
+   "lang": "zh",
+   "title": "新闻资讯 第 47 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/48/",
+   "lang": "zh",
+   "title": "新闻资讯 第 48 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/49/",
+   "lang": "zh",
+   "title": "新闻资讯 第 49 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/50/",
+   "lang": "zh",
+   "title": "新闻资讯 第 50 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/51/",
+   "lang": "zh",
+   "title": "新闻资讯 第 51 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/52/",
+   "lang": "zh",
+   "title": "新闻资讯 第 52 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/53/",
+   "lang": "zh",
+   "title": "新闻资讯 第 53 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/54/",
+   "lang": "zh",
+   "title": "新闻资讯 第 54 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/55/",
+   "lang": "zh",
+   "title": "新闻资讯 第 55 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/56/",
+   "lang": "zh",
+   "title": "新闻资讯 第 56 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/57/",
+   "lang": "zh",
+   "title": "新闻资讯 第 57 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/58/",
+   "lang": "zh",
+   "title": "新闻资讯 第 58 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/59/",
+   "lang": "zh",
+   "title": "新闻资讯 第 59 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/60/",
+   "lang": "zh",
+   "title": "新闻资讯 第 60 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/61/",
+   "lang": "zh",
+   "title": "新闻资讯 第 61 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/62/",
+   "lang": "zh",
+   "title": "新闻资讯 第 62 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/63/",
+   "lang": "zh",
+   "title": "新闻资讯 第 63 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/64/",
+   "lang": "zh",
+   "title": "新闻资讯 第 64 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/65/",
+   "lang": "zh",
+   "title": "新闻资讯 第 65 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/66/",
+   "lang": "zh",
+   "title": "新闻资讯 第 66 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/67/",
+   "lang": "zh",
+   "title": "新闻资讯 第 67 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/68/",
+   "lang": "zh",
+   "title": "新闻资讯 第 68 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/69/",
+   "lang": "zh",
+   "title": "新闻资讯 第 69 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/70/",
+   "lang": "zh",
+   "title": "新闻资讯 第 70 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/71/",
+   "lang": "zh",
+   "title": "新闻资讯 第 71 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/72/",
+   "lang": "zh",
+   "title": "新闻资讯 第 72 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/73/",
+   "lang": "zh",
+   "title": "新闻资讯 第 73 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/74/",
+   "lang": "zh",
+   "title": "新闻资讯 第 74 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/75/",
+   "lang": "zh",
+   "title": "新闻资讯 第 75 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/76/",
+   "lang": "zh",
+   "title": "新闻资讯 第 76 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/77/",
+   "lang": "zh",
+   "title": "新闻资讯 第 77 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/78/",
+   "lang": "zh",
+   "title": "新闻资讯 第 78 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/79/",
+   "lang": "zh",
+   "title": "新闻资讯 第 79 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/80/",
+   "lang": "zh",
+   "title": "新闻资讯 第 80 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/81/",
+   "lang": "zh",
+   "title": "新闻资讯 第 81 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/82/",
+   "lang": "zh",
+   "title": "新闻资讯 第 82 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/83/",
+   "lang": "zh",
+   "title": "新闻资讯 第 83 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/84/",
+   "lang": "zh",
+   "title": "新闻资讯 第 84 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/85/",
+   "lang": "zh",
+   "title": "新闻资讯 第 85 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/86/",
+   "lang": "zh",
+   "title": "新闻资讯 第 86 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/87/",
+   "lang": "zh",
+   "title": "新闻资讯 第 87 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/88/",
+   "lang": "zh",
+   "title": "新闻资讯 第 88 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/89/",
+   "lang": "zh",
+   "title": "新闻资讯 第 89 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/90/",
+   "lang": "zh",
+   "title": "新闻资讯 第 90 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/91/",
+   "lang": "zh",
+   "title": "新闻资讯 第 91 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/92/",
+   "lang": "zh",
+   "title": "新闻资讯 第 92 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/93/",
+   "lang": "zh",
+   "title": "新闻资讯 第 93 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/94/",
+   "lang": "zh",
+   "title": "新闻资讯 第 94 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/95/",
+   "lang": "zh",
+   "title": "新闻资讯 第 95 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/96/",
+   "lang": "zh",
+   "title": "新闻资讯 第 96 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/97/",
+   "lang": "zh",
+   "title": "新闻资讯 第 97 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/98/",
+   "lang": "zh",
+   "title": "新闻资讯 第 98 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/99/",
+   "lang": "zh",
+   "title": "新闻资讯 第 99 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/100/",
+   "lang": "zh",
+   "title": "新闻资讯 第 100 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/101/",
+   "lang": "zh",
+   "title": "新闻资讯 第 101 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/102/",
+   "lang": "zh",
+   "title": "新闻资讯 第 102 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/103/",
+   "lang": "zh",
+   "title": "新闻资讯 第 103 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/104/",
+   "lang": "zh",
+   "title": "新闻资讯 第 104 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/105/",
+   "lang": "zh",
+   "title": "新闻资讯 第 105 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/106/",
+   "lang": "zh",
+   "title": "新闻资讯 第 106 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/107/",
+   "lang": "zh",
+   "title": "新闻资讯 第 107 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/108/",
+   "lang": "zh",
+   "title": "新闻资讯 第 108 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/109/",
+   "lang": "zh",
+   "title": "新闻资讯 第 109 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/110/",
+   "lang": "zh",
+   "title": "新闻资讯 第 110 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/111/",
+   "lang": "zh",
+   "title": "新闻资讯 第 111 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/112/",
+   "lang": "zh",
+   "title": "新闻资讯 第 112 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/113/",
+   "lang": "zh",
+   "title": "新闻资讯 第 113 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/114/",
+   "lang": "zh",
+   "title": "新闻资讯 第 114 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/115/",
+   "lang": "zh",
+   "title": "新闻资讯 第 115 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/116/",
+   "lang": "zh",
+   "title": "新闻资讯 第 116 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/117/",
+   "lang": "zh",
+   "title": "新闻资讯 第 117 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/118/",
+   "lang": "zh",
+   "title": "新闻资讯 第 118 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/119/",
+   "lang": "zh",
+   "title": "新闻资讯 第 119 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/120/",
+   "lang": "zh",
+   "title": "新闻资讯 第 120 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/121/",
+   "lang": "zh",
+   "title": "新闻资讯 第 121 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/122/",
+   "lang": "zh",
+   "title": "新闻资讯 第 122 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/123/",
+   "lang": "zh",
+   "title": "新闻资讯 第 123 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/124/",
+   "lang": "zh",
+   "title": "新闻资讯 第 124 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/125/",
+   "lang": "zh",
+   "title": "新闻资讯 第 125 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/126/",
+   "lang": "zh",
+   "title": "新闻资讯 第 126 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/127/",
+   "lang": "zh",
+   "title": "新闻资讯 第 127 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/128/",
+   "lang": "zh",
+   "title": "新闻资讯 第 128 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/129/",
+   "lang": "zh",
+   "title": "新闻资讯 第 129 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/130/",
+   "lang": "zh",
+   "title": "新闻资讯 第 130 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/131/",
+   "lang": "zh",
+   "title": "新闻资讯 第 131 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/132/",
+   "lang": "zh",
+   "title": "新闻资讯 第 132 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/133/",
+   "lang": "zh",
+   "title": "新闻资讯 第 133 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/134/",
+   "lang": "zh",
+   "title": "新闻资讯 第 134 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/135/",
+   "lang": "zh",
+   "title": "新闻资讯 第 135 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/136/",
+   "lang": "zh",
+   "title": "新闻资讯 第 136 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/137/",
+   "lang": "zh",
+   "title": "新闻资讯 第 137 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/138/",
+   "lang": "zh",
+   "title": "新闻资讯 第 138 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/139/",
+   "lang": "zh",
+   "title": "新闻资讯 第 139 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/140/",
+   "lang": "zh",
+   "title": "新闻资讯 第 140 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/141/",
+   "lang": "zh",
+   "title": "新闻资讯 第 141 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/142/",
+   "lang": "zh",
+   "title": "新闻资讯 第 142 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/143/",
+   "lang": "zh",
+   "title": "新闻资讯 第 143 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/144/",
+   "lang": "zh",
+   "title": "新闻资讯 第 144 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/145/",
+   "lang": "zh",
+   "title": "新闻资讯 第 145 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/146/",
+   "lang": "zh",
+   "title": "新闻资讯 第 146 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/147/",
+   "lang": "zh",
+   "title": "新闻资讯 第 147 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/148/",
+   "lang": "zh",
+   "title": "新闻资讯 第 148 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/149/",
+   "lang": "zh",
+   "title": "新闻资讯 第 149 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/150/",
+   "lang": "zh",
+   "title": "新闻资讯 第 150 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/151/",
+   "lang": "zh",
+   "title": "新闻资讯 第 151 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/152/",
+   "lang": "zh",
+   "title": "新闻资讯 第 152 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/153/",
+   "lang": "zh",
+   "title": "新闻资讯 第 153 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/154/",
+   "lang": "zh",
+   "title": "新闻资讯 第 154 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/155/",
+   "lang": "zh",
+   "title": "新闻资讯 第 155 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/156/",
+   "lang": "zh",
+   "title": "新闻资讯 第 156 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/157/",
+   "lang": "zh",
+   "title": "新闻资讯 第 157 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/158/",
+   "lang": "zh",
+   "title": "新闻资讯 第 158 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/159/",
+   "lang": "zh",
+   "title": "新闻资讯 第 159 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/160/",
+   "lang": "zh",
+   "title": "新闻资讯 第 160 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/161/",
+   "lang": "zh",
+   "title": "新闻资讯 第 161 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/162/",
+   "lang": "zh",
+   "title": "新闻资讯 第 162 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/163/",
+   "lang": "zh",
+   "title": "新闻资讯 第 163 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/164/",
+   "lang": "zh",
+   "title": "新闻资讯 第 164 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/165/",
+   "lang": "zh",
+   "title": "新闻资讯 第 165 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/166/",
+   "lang": "zh",
+   "title": "新闻资讯 第 166 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/167/",
+   "lang": "zh",
+   "title": "新闻资讯 第 167 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/168/",
+   "lang": "zh",
+   "title": "新闻资讯 第 168 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/169/",
+   "lang": "zh",
+   "title": "新闻资讯 第 169 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/170/",
+   "lang": "zh",
+   "title": "新闻资讯 第 170 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/171/",
+   "lang": "zh",
+   "title": "新闻资讯 第 171 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/172/",
+   "lang": "zh",
+   "title": "新闻资讯 第 172 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/173/",
+   "lang": "zh",
+   "title": "新闻资讯 第 173 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/174/",
+   "lang": "zh",
+   "title": "新闻资讯 第 174 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/175/",
+   "lang": "zh",
+   "title": "新闻资讯 第 175 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/176/",
+   "lang": "zh",
+   "title": "新闻资讯 第 176 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/177/",
+   "lang": "zh",
+   "title": "新闻资讯 第 177 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/178/",
+   "lang": "zh",
+   "title": "新闻资讯 第 178 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/179/",
+   "lang": "zh",
+   "title": "新闻资讯 第 179 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/180/",
+   "lang": "zh",
+   "title": "新闻资讯 第 180 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/181/",
+   "lang": "zh",
+   "title": "新闻资讯 第 181 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/182/",
+   "lang": "zh",
+   "title": "新闻资讯 第 182 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/183/",
+   "lang": "zh",
+   "title": "新闻资讯 第 183 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/184/",
+   "lang": "zh",
+   "title": "新闻资讯 第 184 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/185/",
+   "lang": "zh",
+   "title": "新闻资讯 第 185 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/186/",
+   "lang": "zh",
+   "title": "新闻资讯 第 186 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/187/",
+   "lang": "zh",
+   "title": "新闻资讯 第 187 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/188/",
+   "lang": "zh",
+   "title": "新闻资讯 第 188 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/189/",
+   "lang": "zh",
+   "title": "新闻资讯 第 189 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/190/",
+   "lang": "zh",
+   "title": "新闻资讯 第 190 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/191/",
+   "lang": "zh",
+   "title": "新闻资讯 第 191 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/192/",
+   "lang": "zh",
+   "title": "新闻资讯 第 192 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/193/",
+   "lang": "zh",
+   "title": "新闻资讯 第 193 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/194/",
+   "lang": "zh",
+   "title": "新闻资讯 第 194 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/195/",
+   "lang": "zh",
+   "title": "新闻资讯 第 195 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/196/",
+   "lang": "zh",
+   "title": "新闻资讯 第 196 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/197/",
+   "lang": "zh",
+   "title": "新闻资讯 第 197 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/198/",
+   "lang": "zh",
+   "title": "新闻资讯 第 198 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/199/",
+   "lang": "zh",
+   "title": "新闻资讯 第 199 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/200/",
+   "lang": "zh",
+   "title": "新闻资讯 第 200 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/201/",
+   "lang": "zh",
+   "title": "新闻资讯 第 201 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/202/",
+   "lang": "zh",
+   "title": "新闻资讯 第 202 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/203/",
+   "lang": "zh",
+   "title": "新闻资讯 第 203 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/204/",
+   "lang": "zh",
+   "title": "新闻资讯 第 204 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/205/",
+   "lang": "zh",
+   "title": "新闻资讯 第 205 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/206/",
+   "lang": "zh",
+   "title": "新闻资讯 第 206 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/207/",
+   "lang": "zh",
+   "title": "新闻资讯 第 207 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/208/",
+   "lang": "zh",
+   "title": "新闻资讯 第 208 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/209/",
+   "lang": "zh",
+   "title": "新闻资讯 第 209 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/210/",
+   "lang": "zh",
+   "title": "新闻资讯 第 210 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/211/",
+   "lang": "zh",
+   "title": "新闻资讯 第 211 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/212/",
+   "lang": "zh",
+   "title": "新闻资讯 第 212 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/213/",
+   "lang": "zh",
+   "title": "新闻资讯 第 213 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/214/",
+   "lang": "zh",
+   "title": "新闻资讯 第 214 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/215/",
+   "lang": "zh",
+   "title": "新闻资讯 第 215 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/216/",
+   "lang": "zh",
+   "title": "新闻资讯 第 216 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/217/",
+   "lang": "zh",
+   "title": "新闻资讯 第 217 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/218/",
+   "lang": "zh",
+   "title": "新闻资讯 第 218 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/219/",
+   "lang": "zh",
+   "title": "新闻资讯 第 219 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/220/",
+   "lang": "zh",
+   "title": "新闻资讯 第 220 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/221/",
+   "lang": "zh",
+   "title": "新闻资讯 第 221 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/222/",
+   "lang": "zh",
+   "title": "新闻资讯 第 222 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/223/",
+   "lang": "zh",
+   "title": "新闻资讯 第 223 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/224/",
+   "lang": "zh",
+   "title": "新闻资讯 第 224 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/225/",
+   "lang": "zh",
+   "title": "新闻资讯 第 225 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/226/",
+   "lang": "zh",
+   "title": "新闻资讯 第 226 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/227/",
+   "lang": "zh",
+   "title": "新闻资讯 第 227 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/228/",
+   "lang": "zh",
+   "title": "新闻资讯 第 228 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/229/",
+   "lang": "zh",
+   "title": "新闻资讯 第 229 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/230/",
+   "lang": "zh",
+   "title": "新闻资讯 第 230 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/231/",
+   "lang": "zh",
+   "title": "新闻资讯 第 231 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/232/",
+   "lang": "zh",
+   "title": "新闻资讯 第 232 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/233/",
+   "lang": "zh",
+   "title": "新闻资讯 第 233 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/234/",
+   "lang": "zh",
+   "title": "新闻资讯 第 234 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/235/",
+   "lang": "zh",
+   "title": "新闻资讯 第 235 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/236/",
+   "lang": "zh",
+   "title": "新闻资讯 第 236 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/237/",
+   "lang": "zh",
+   "title": "新闻资讯 第 237 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/238/",
+   "lang": "zh",
+   "title": "新闻资讯 第 238 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/239/",
+   "lang": "zh",
+   "title": "新闻资讯 第 239 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/240/",
+   "lang": "zh",
+   "title": "新闻资讯 第 240 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/241/",
+   "lang": "zh",
+   "title": "新闻资讯 第 241 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/242/",
+   "lang": "zh",
+   "title": "新闻资讯 第 242 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/243/",
+   "lang": "zh",
+   "title": "新闻资讯 第 243 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/244/",
+   "lang": "zh",
+   "title": "新闻资讯 第 244 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/245/",
+   "lang": "zh",
+   "title": "新闻资讯 第 245 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/246/",
+   "lang": "zh",
+   "title": "新闻资讯 第 246 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/247/",
+   "lang": "zh",
+   "title": "新闻资讯 第 247 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/248/",
+   "lang": "zh",
+   "title": "新闻资讯 第 248 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/249/",
+   "lang": "zh",
+   "title": "新闻资讯 第 249 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/250/",
+   "lang": "zh",
+   "title": "新闻资讯 第 250 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/251/",
+   "lang": "zh",
+   "title": "新闻资讯 第 251 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/252/",
+   "lang": "zh",
+   "title": "新闻资讯 第 252 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/253/",
+   "lang": "zh",
+   "title": "新闻资讯 第 253 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/254/",
+   "lang": "zh",
+   "title": "新闻资讯 第 254 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/255/",
+   "lang": "zh",
+   "title": "新闻资讯 第 255 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/256/",
+   "lang": "zh",
+   "title": "新闻资讯 第 256 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/257/",
+   "lang": "zh",
+   "title": "新闻资讯 第 257 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/258/",
+   "lang": "zh",
+   "title": "新闻资讯 第 258 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/259/",
+   "lang": "zh",
+   "title": "新闻资讯 第 259 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/260/",
+   "lang": "zh",
+   "title": "新闻资讯 第 260 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/261/",
+   "lang": "zh",
+   "title": "新闻资讯 第 261 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/262/",
+   "lang": "zh",
+   "title": "新闻资讯 第 262 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/263/",
+   "lang": "zh",
+   "title": "新闻资讯 第 263 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/264/",
+   "lang": "zh",
+   "title": "新闻资讯 第 264 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/265/",
+   "lang": "zh",
+   "title": "新闻资讯 第 265 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/266/",
+   "lang": "zh",
+   "title": "新闻资讯 第 266 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/267/",
+   "lang": "zh",
+   "title": "新闻资讯 第 267 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/268/",
+   "lang": "zh",
+   "title": "新闻资讯 第 268 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/page/269/",
+   "lang": "zh",
+   "title": "新闻资讯 第 269 页_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-10/",
+   "lang": "zh",
+   "title": "城市管廊通信远供系统日常怎么维护？月度与季度巡检清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-09/",
+   "lang": "zh",
+   "title": "工业园区通信远供怎么选型？关键参数与配置要点_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-08/",
+   "lang": "zh",
+   "title": "工业园区通信远距离供电压降怎么算？附计算步骤与算例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-07/",
+   "lang": "zh",
+   "title": "收费站基站直流远供和就近取电有什么区别？初装、电费与运维对比_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-06/",
+   "lang": "zh",
+   "title": "景区通信远供工作原理是什么？局端到末端全链路讲清_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-05/",
+   "lang": "zh",
+   "title": "机场通信局站远供负载怎么统计？同时率与 20% 余量的取法_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-04/",
+   "lang": "zh",
+   "title": "矿区通信基站远供电缆截面怎么选？按距离与电流核算_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-03/",
+   "lang": "zh",
+   "title": "矿区通信机房远供常见故障有哪些？原因与排查顺序_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-02/",
+   "lang": "zh",
+   "title": "隧道通信设备远供有哪些型号？按功率与距离选型_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270102-01/",
+   "lang": "zh",
+   "title": "高速公路基站远供电源招标参数怎么写？关键技术指标清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-10/",
+   "lang": "zh",
+   "title": "城市管廊通信设备远供厂家怎么选？资质、案例与交付核验清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-09/",
+   "lang": "zh",
+   "title": "工业园区通信远供后期怎么扩容？主干线与回路预留要点_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-08/",
+   "lang": "zh",
+   "title": "工业园区通信远供工作原理是什么？局端到末端全链路讲清_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-07/",
+   "lang": "zh",
+   "title": "收费站通信远距离供电怎么调试？送电前检查与调试步骤_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-06/",
+   "lang": "zh",
+   "title": "景区5G基站远供安装要注意什么？施工与验收要点_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-05/",
+   "lang": "zh",
+   "title": "机场通信远供怎么远程监控？RS485、告警与远程重启_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-04/",
+   "lang": "zh",
+   "title": "港口码头基站直流远供询价要提供哪些参数？6 项资料清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-03/",
+   "lang": "zh",
+   "title": "矿区基站远供电源多少钱一套？报价构成与配置清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-02/",
+   "lang": "zh",
+   "title": "视频监控通信基站远供日常怎么维护？月度与季度巡检清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20270101-01/",
+   "lang": "zh",
+   "title": "高速公路通信局站远供常见故障有哪些？原因与排查顺序_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-10/",
+   "lang": "zh",
+   "title": "通信远供接线图：询价要提供哪些参数？6项资料清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-09/",
+   "lang": "zh",
+   "title": "5G基站功耗：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-08/",
+   "lang": "zh",
+   "title": "通信远供扩容：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-07/",
+   "lang": "zh",
+   "title": "通信远供备电：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-06/",
+   "lang": "zh",
+   "title": "通信远供电缆：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-05/",
+   "lang": "zh",
+   "title": "基站功耗清单：末端48V/220V怎么匹配？最低输入电压核对_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-04/",
+   "lang": "zh",
+   "title": "基站远供压降计算：电缆截面怎么选？9km回路核算示例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-03/",
+   "lang": "zh",
+   "title": "通信远供选型：局端容量选多大？并机与N+1配置说明_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-02/",
+   "lang": "zh",
+   "title": "通信远供区别：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261231-01/",
+   "lang": "zh",
+   "title": "通信远供系统组成：压降怎么算？以6km、1.5kW为例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-10/",
+   "lang": "zh",
+   "title": "通信远供备电：询价要提供哪些参数？6项资料清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-09/",
+   "lang": "zh",
+   "title": "通信远供电缆：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-08/",
+   "lang": "zh",
+   "title": "基站功耗清单：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-07/",
+   "lang": "zh",
+   "title": "基站远供压降计算：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-06/",
+   "lang": "zh",
+   "title": "通信远供选型：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-05/",
+   "lang": "zh",
+   "title": "通信远供区别：末端48V/220V怎么匹配？最低输入电压核对_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-04/",
+   "lang": "zh",
+   "title": "通信远供系统组成：电缆截面怎么选？8km回路核算示例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-03/",
+   "lang": "zh",
+   "title": "通信远供和市电引入：局端容量选多大？并机与N+1配置说明_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-02/",
+   "lang": "zh",
+   "title": "通信远供48V：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261230-01/",
+   "lang": "zh",
+   "title": "通信远距离供电：压降怎么算？以10km、2.25kW为例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-10/",
+   "lang": "zh",
+   "title": "基站远供压降计算：询价要提供哪些参数？6项资料清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-09/",
+   "lang": "zh",
+   "title": "通信远供选型：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-08/",
+   "lang": "zh",
+   "title": "通信远供区别：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-07/",
+   "lang": "zh",
+   "title": "通信远供系统组成：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-06/",
+   "lang": "zh",
+   "title": "通信远供和市电引入：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-05/",
+   "lang": "zh",
+   "title": "通信远供48V：末端48V/220V怎么匹配？最低输入电压核_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-04/",
+   "lang": "zh",
+   "title": "通信远距离供电：电缆截面怎么选？7km回路核算示例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-03/",
+   "lang": "zh",
+   "title": "通信远供非标定制：局端容量选多大？并机与N+1配置说明_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-02/",
+   "lang": "zh",
+   "title": "通信远供质保：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261229-01/",
+   "lang": "zh",
+   "title": "通信远供招标：压降怎么算？以9km、1.75kW为例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-10/",
+   "lang": "zh",
+   "title": "通信远供系统组成：询价要提供哪些参数？6项资料清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-09/",
+   "lang": "zh",
+   "title": "通信远供和市电引入：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-08/",
+   "lang": "zh",
+   "title": "通信远供48V：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-07/",
+   "lang": "zh",
+   "title": "通信远距离供电：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-06/",
+   "lang": "zh",
+   "title": "通信远供非标定制：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-05/",
+   "lang": "zh",
+   "title": "通信远供质保：末端48V/220V怎么匹配？最低输入电压核对_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-04/",
+   "lang": "zh",
+   "title": "通信远供招标：电缆截面怎么选？6km回路核算示例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-03/",
+   "lang": "zh",
+   "title": "通信远供价格：局端容量选多大？并机与N+1配置说明_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-02/",
+   "lang": "zh",
+   "title": "通信远供厂家：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261228-01/",
+   "lang": "zh",
+   "title": "通信远供改造：压降怎么算？以8km、2.5kW为例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-10/",
+   "lang": "zh",
+   "title": "通信远距离供电：询价要提供哪些参数？6项资料清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-09/",
+   "lang": "zh",
+   "title": "通信远供非标定制：怎么远程监控？RS485、告警与重启配置_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-08/",
+   "lang": "zh",
+   "title": "通信远供质保：后期要扩容，主干线和回路怎么预留？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-07/",
+   "lang": "zh",
+   "title": "通信远供招标：拓扑怎么布？点对点、集中供多点与分段比较_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-06/",
+   "lang": "zh",
+   "title": "通信远供价格：防雷接地怎么做？SPD分级与IP等级选择_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-05/",
+   "lang": "zh",
+   "title": "通信远供厂家：末端48V/220V怎么匹配？最低输入电压核对_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-04/",
+   "lang": "zh",
+   "title": "通信远供改造：电缆截面怎么选？10km回路核算示例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-03/",
+   "lang": "zh",
+   "title": "专网通信远供：局端容量选多大？并机与N+1配置说明_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-02/",
+   "lang": "zh",
+   "title": "偏远站址远供：负载怎么统计？同时率与20%余量的取法_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/daily-20261227-01/",
+   "lang": "zh",
+   "title": "通信机房48V远供：压降怎么算？以7km、2.0kW为例_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s28/",
+   "lang": "zh",
+   "title": "通信远供非标定制：通信机架与户外柜非标定制流程_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s27/",
+   "lang": "zh",
+   "title": "通信远供质保：通信远供设备交期与质保怎么约定？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s26/",
+   "lang": "zh",
+   "title": "通信远供招标：通信远供设备招标参数模板_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s25/",
+   "lang": "zh",
+   "title": "通信远供价格：通信远供设备报价由什么决定？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s24/",
+   "lang": "zh",
+   "title": "通信远供厂家：通信远供电源厂家怎么选？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s23/",
+   "lang": "zh",
+   "title": "通信远供改造：既有通信站址远供改造怎么做？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s22/",
+   "lang": "zh",
+   "title": "专网通信远供：广电与专网站点怎么集中供电？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s21/",
+   "lang": "zh",
+   "title": "偏远站址远供：偏远站址无市电，远供和光伏怎么选？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s20/",
+   "lang": "zh",
+   "title": "通信机房48V远供：通信机房 DC48V 怎么集中供电？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s19/",
+   "lang": "zh",
+   "title": "微波站远供：微波站与直放站怎么远供？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s18/",
+   "lang": "zh",
+   "title": "5G基站远供：5G 基站远距离供电怎么做？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s17/",
+   "lang": "zh",
+   "title": "通信远供巡检：通信远供日常巡检清单_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s16/",
+   "lang": "zh",
+   "title": "通信远供故障排查：通信远供断站怎么排查？告警怎么看？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s15/",
+   "lang": "zh",
+   "title": "通信远供防雷接地：通信站点与铁塔怎么防雷接地？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s14/",
+   "lang": "zh",
+   "title": "通信远供机架安装：通信机房模块化机架怎么安装、怎么配 N+1_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s13/",
+   "lang": "zh",
+   "title": "通信远供接线图与机房安装要点_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s12/",
+   "lang": "zh",
+   "title": "5G基站功耗：5G 基站功耗与远供容量怎么配？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s11/",
+   "lang": "zh",
+   "title": "通信远供扩容：通信远供怎么扩容？预留与并机_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s10/",
+   "lang": "zh",
+   "title": "通信远供备电：通信远供要不要备电？备电怎么算？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s09/",
+   "lang": "zh",
+   "title": "通信远供电缆：通信远供用电缆还是复合光缆？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s08/",
+   "lang": "zh",
+   "title": "基站功耗清单：单站功耗与机房端容量怎么算？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s07/",
+   "lang": "zh",
+   "title": "基站远供压降计算：基站远供距离与压降怎么算？含 10 站址算_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s06/",
+   "lang": "zh",
+   "title": "通信远供选型：通信远供系统怎么选？五步配出机房与站点配置_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s05/",
+   "lang": "zh",
+   "title": "通信远供区别：通信远供和普通直流远供有什么区别？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s04/",
+   "lang": "zh",
+   "title": "通信远供系统组成：通信远供系统由哪些设备组成？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s03/",
+   "lang": "zh",
+   "title": "通信远供和市电引入有什么区别？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s02/",
+   "lang": "zh",
+   "title": "通信远供48V：通信远供为什么在机房集中 48V？_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "news/s01/",
+   "lang": "zh",
+   "title": "通信远距离供电是什么？机房集中+站点降压讲清_通信远供_能华",
+   "type": ""
+  },
+  {
+   "rel": "en/",
+   "lang": "en",
+   "title": "Telecom Remote Power | DC 48 V Base Station Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/",
+   "lang": "en",
+   "title": "Telecom Remote Power Products | Head-end, Line, Terminal & Outdoor Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/",
+   "lang": "en",
+   "title": "Head-end Generation – Telecom Remote Power Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/power-generator.html",
+   "lang": "en",
+   "title": "Remote Feeding Power Generator ZGY-SG | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/headend/modular-rack.html",
+   "lang": "en",
+   "title": "Modular Remote Power Rack ZGY-RM | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/",
+   "lang": "en",
+   "title": "Terminal Conversion & Distribution – Telecom Remote Power Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/intelligent-conversion-cabinet.html",
+   "lang": "en",
+   "title": "Intelligent Terminal Power Conversion Cabinet ZGY-ATS | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/terminal/remote-terminal.html",
+   "lang": "en",
+   "title": "Remote Feeding System Terminal ZGY-RT | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/",
+   "lang": "en",
+   "title": "Outdoor Cabinets & Power Modules – Telecom Remote Power Equipment | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/smart-outdoor-cabinet.html",
+   "lang": "en",
+   "title": "Smart Outdoor Remote Power Cabinet ZGY-OC | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/cast-aluminum-module.html",
+   "lang": "en",
+   "title": "Cast-aluminium Waterproof Remote Power Module ZGY-M | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/products/outdoor/aluminum-module.html",
+   "lang": "en",
+   "title": "Aluminium-housing Outdoor Remote Power Module ZGY-ML | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/",
+   "lang": "en",
+   "title": "Telecom Remote Power Solutions by Application | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/5g-base-station.html",
+   "lang": "en",
+   "title": "5G Base Station & Telecom Site Remote Power | Telecom Remote Power Solution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/microwave-repeater.html",
+   "lang": "en",
+   "title": "Microwave Station, Repeater & Remote Site Remote Power | Telecom Remote Power Solution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/solutions/telecom-room.html",
+   "lang": "en",
+   "title": "Telecom Room & Edge Room DC 48 V Centralized Power | Telecom Remote Power Solution | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/guide.html",
+   "lang": "en",
+   "title": "Telecom Remote Power Sizing Guide – Five Steps to Select a System | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/voltage-drop.html",
+   "lang": "en",
+   "title": "Remote Power Voltage Drop Calculator | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/compare.html",
+   "lang": "en",
+   "title": "DC Remote Power vs AC Remote Power vs Local Supply | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/principle.html",
+   "lang": "en",
+   "title": "How DC Remote Power Works – System Principle | Telecom Remote Power | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/selection/faq.html",
+   "lang": "en",
+   "title": "Telecom Remote Power FAQ – Frequently Asked Questions | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/",
+   "lang": "en",
+   "title": "Telecom Remote Power Project Reference Templates | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/5g.html",
+   "lang": "en",
+   "title": "Telecom Remote Power Case Reference: Remote Power Reference Project | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/cases/microwave.html",
+   "lang": "en",
+   "title": "Telecom Remote Power Case Reference: Remote Power Reference Project | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/support/downloads.html",
+   "lang": "en",
+   "title": "Telecom Remote Power Technical Downloads – Selection Manuals & Datasheets | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/support/installation.html",
+   "lang": "en",
+   "title": "Telecom Remote Power Installation & Commissioning Guide | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/support/inquiry-checklist.html",
+   "lang": "en",
+   "title": "Request a Telecom Remote Power Quote – Six Inputs for a Fast Proposal | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/about/",
+   "lang": "en",
+   "title": "About NH POWER – Telecom Remote Power Manufacturer | Jinan Nenghua",
+   "type": ""
+  },
+  {
+   "rel": "en/about/factory.html",
+   "lang": "en",
+   "title": "NH POWER Factory – Manufacturing & Testing | Telecom Remote Power",
+   "type": ""
+  },
+  {
+   "rel": "en/contact/",
+   "lang": "en",
+   "title": "Contact NH POWER – Telecom Remote Power Engineering & Sales",
+   "type": ""
+  },
+  {
+   "rel": "en/news/",
+   "lang": "en",
+   "title": "Telecom Remote Power News & Technical Insights | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/voltage-drop/",
+   "lang": "en",
+   "title": "How to calculate voltage drop on a 400–1500 V  | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/rfq-checklist/",
+   "lang": "en",
+   "title": "Five inputs every remote power RFQ should incl | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/dc-vs-local-ac/",
+   "lang": "en",
+   "title": "DC remote power vs local AC connections for sc | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/ip65-vs-ip67/",
+   "lang": "en",
+   "title": "IP65 vs IP67: choosing outdoor enclosures and  | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/spd-and-earthing/",
+   "lang": "en",
+   "title": "Designing surge protection and earthing for lo | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "en/news/commissioning/",
+   "lang": "en",
+   "title": "A practical checklist for remote power commiss | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "privacy/",
+   "lang": "zh",
+   "title": "隐私政策_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "en/privacy/",
+   "lang": "en",
+   "title": "Privacy Policy | NH POWER",
+   "type": ""
+  },
+  {
+   "rel": "sitemap/",
+   "lang": "zh",
+   "title": "网站地图_能华机电",
+   "type": ""
+  },
+  {
+   "rel": "en/sitemap/",
+   "lang": "en",
+   "title": "Telecom Remote Power Site Map – All Pages | NH POWER",
+   "type": ""
+  }
+ ]
+}
