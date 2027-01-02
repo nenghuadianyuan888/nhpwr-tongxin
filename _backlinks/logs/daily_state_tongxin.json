@@ -32,9 +32,9 @@
     },
     "telegraph": {
       "status": "published",
-      "url": "https://telegra.ph/城市管廊通信设备远供厂家怎么选资质案例与交付核验清单--Nenghua-Telecom-Remote-Power-01-01",
-      "detail": "Telegraph 新页面已发布，指向 https://tongxin.nhpwr.com/news/daily-20270101-10/",
-      "at": "2027-01-01T16:53:55+08:00"
+      "url": "https://telegra.ph/城市管廊通信远供系统日常怎么维护月度与季度巡检清单--Nenghua-Telecom-Remote-Power-01-02",
+      "detail": "Telegraph 新页面已发布，指向 https://tongxin.nhpwr.com/news/daily-20270102-10/",
+      "at": "2027-01-02T16:29:22+08:00"
     },
     "quukke": {
       "status": "published",
@@ -350,9 +350,16 @@
         "title": "城市管廊通信设备远供厂家怎么选？资质、案例与交付核验清单 | Nenghua Telecom Remote Power",
         "target": "https://tongxin.nhpwr.com/news/daily-20270101-10/",
         "at": "2027-01-01T16:53:55+08:00"
+      },
+      {
+        "date": "2027-01-02",
+        "url": "https://telegra.ph/城市管廊通信远供系统日常怎么维护月度与季度巡检清单--Nenghua-Telecom-Remote-Power-01-02",
+        "title": "城市管廊通信远供系统日常怎么维护？月度与季度巡检清单 | Nenghua Telecom Remote Power",
+        "target": "https://tongxin.nhpwr.com/news/daily-20270102-10/",
+        "at": "2027-01-02T16:29:22+08:00"
       }
     ],
     "access_token": "12b4c3384896fddd2396b0628c2a9ee21523f43befd860b910ffca7439bd"
   },
-  "updated_at": "2027-01-01T16:53:57+08:00"
+  "updated_at": "2027-01-02T16:29:22+08:00"
 }
